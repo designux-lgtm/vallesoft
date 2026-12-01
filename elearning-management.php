@@ -22,7 +22,7 @@
                 <div class="space-y-5" style="opacity: 1; transform: none;">
 
                     <div class="row justify-between">
-                        <div class="col-md-7 space-y-5 scroll-animation scroll-left">
+                        <div class="col-md-6 space-y-5 scroll-animation scroll-left">
                             <div class="space-y-3">
                                 <h4 class="font-display font-semibold ">Elearning Management System</h4>
                                 <p class="scroll-animation">The System is a broad term used to describe software tools designed to manage user learning interventions and provide access to online learning services for students, teacher, and administrator.
@@ -50,7 +50,7 @@
                             </div>
                         </div>
                         <div class="col-md-5 scroll-animation scroll-right">
-                            <img class="w-100" src="assets/images/Empowering-startups_v1-01-1024x1024.png" alt="">
+                            <img class="w-100 rounded-5" src="assets/images/Empowering-startups_v1-01-1024x1024.png" alt="">
                         </div>
                     </div>
                     <div class="space-y-3">

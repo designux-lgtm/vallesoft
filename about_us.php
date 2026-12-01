@@ -17,9 +17,9 @@
     </div>
     <section class=" mb-5">
         <div class=" max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class=" mb-5 grid grid-cols-1 lg:grid-cols-[1.15fr,1fr] gap-12 lg:gap-16 ">
+            <div class=" mb-5 row justify-between">
 
-                <div class="scroll-animation scroll-left">
+                <div class="scroll-animation scroll-left col-md-6">
                     <div class="space-y-4">
                         <h4 class=" font-display font-semibold">VALLESOFT is An ISO 9001:2015 & 27001:2013 certified
                         </h4>
@@ -39,7 +39,7 @@
                         </p>
                     </div>
                 </div>
-                <div class=" relative" style="opacity: 1; transform: none;">
+                <div class=" relative col-md-3" style="opacity: 1; transform: none;">
                     <div class="scroll-animation scroll-right relative aspect-[4/5] rounded-3xl overflow-hidden border border-border shadow-[0_30px_80px_-30px_hsl(222_47%_11%/0.3)]">
                         <img src="assets/images/conference-room-interior-modern-office-with-white-walls-monitor.jpg"
                             alt=""

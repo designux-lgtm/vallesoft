@@ -16,9 +16,8 @@
             <div class="max-w-sm">
                 <a class="inline-flex" aria-label="" href="#">
                     <div class="flex items-center gap-2.5 group">
-                        <div
-                            class="">
-                            <img src="assets/images/logo-2.png" alt="" />
+                        <div class="">
+                            <img  style="filter: brightness(0) invert(1);" src="assets/images/logo-2.png" alt="" />
                         </div>
                     </div>
                 </a>

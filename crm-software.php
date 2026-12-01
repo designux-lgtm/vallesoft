@@ -17,22 +17,13 @@
     </div>
 
     <style>
-        .video-box {
+        /* .video-box {
             width: 100%;
             height: 383px;
             overflow: hidden;
             position: relative;
-        }
+        } */
 
-        .video-box video {
-            width: 100%;
-            height: calc(100% + 150px);
-            /* object-fit: cover; */
-            object-position: center;
-            position: absolute;
-            top: 0;
-            left: 0;
-        }
 
         .video-effect {
             position: relative;
@@ -40,7 +31,6 @@
             /* height: 400px; */
             overflow: hidden;
             border-radius: 12px;
-            background: #080b12;
             box-shadow: 0 8px 35px rgba(0, 120, 255, 0.15);
         }
 
@@ -84,7 +74,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div>
                 <div class="space-y-5" style="opacity: 1; transform: none;">
-                    <div class="row gap-12">
+                    <div class="row gap-12 justify-between">
                         <div class="col-md-3">
                             <div class="space-y-3">
                                 <h4 class="font-display font-semibold scroll-animation">CRM - Customer Relationship Management</h4>
@@ -222,7 +212,7 @@
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 gap-y-3 pt-4 border-t border-dashed border-border">
                             <div>
-                                <img class="w-100" src="assets/images/pngtree-green-bar-graph-showing-upward-growth-trend-png-image_16258899.png" alt="">
+                                <img class="w-100" src="assets/images/online-store-76.png" alt="">
                             </div>
                             <div>
                                 <ul class="">
@@ -276,7 +266,7 @@
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 gap-y-3 pt-4 border-t border-dashed border-border">
                             <div>
-                                <img class="w-100" src="assets/images/3d-business-case-brown-leather-businessman-briefcase-png.png" alt="">
+                                <img class="w-75" src="assets/images/undraw_shopping-spree_h07u.png" alt="">
                             </div>
                             <div>
                                 <ul class="">
@@ -337,7 +327,7 @@
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 gap-y-3 pt-4 border-t border-dashed border-border">
                             <div>
-                                <img class="w-100" src="assets/images/pngtree-technical-team-icon-teamwork-support-vector-vector-png-image_38010796.png" alt="">
+                                <img class="w-100" src="assets/images/undraw_live-support_9y6n.png" alt="">
                             </div>
                             <div>
                                 <ul class="">
@@ -411,7 +401,7 @@
     <section class="mb-5">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="row gap-12 lg:gap-16">
-                <div class="scroll-animation scroll-left col-md-7">
+                <div class="scroll-animation scroll-left col-md-8">
                     <div class="flex flex-col items-start text-left max-w-3xl  space-y-4 w-75" style="opacity: 1; transform: none;">
                         <h4 class="font-display font-semibold scroll-animation">Benefits of CRM Software</h4>
                         <ul class="list-disc list-outside ml-4 space-y-2">
@@ -436,7 +426,7 @@
                         </ul>
                     </div>
                 </div>
-                <div class="relative col-md-4" style="opacity: 1; transform: none;">
+                <div class="relative col-md-3" style="opacity: 1; transform: none;">
                     <!-- <div class="scroll-animation scroll-right">
                         <img src="assets/images/images.png" alt="" class="">
                     </div> -->

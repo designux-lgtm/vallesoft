@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Lead Management Funnel</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&display=swap">
+    <style>
+        :root {
+            box-sizing: border-box;
+            padding-top: env(safe-area-inset-top, 0px);
+            padding-bottom: env(safe-area-inset-bottom, 0px);
+            --bg: #f5f2ff;
+            --ink: #1b1740;
+            --muted: #6b6790;
+            --gap: #f5f2ff;
+            --glass: rgba(255, 255, 255, .55);
+            --edge: rgba(79, 70, 229, .25);
+            --m1: rgba(167, 139, 250, .45);
+            --m2: rgba(56, 189, 248, .35);
+            --m3: rgba(251, 146, 60, .28)
+        }
+
+        @media (prefers-color-scheme:dark) {
+            :root:not([data-theme="light"]) {
+                --bg: #0a0818;
+                --ink: #f1eeff;
+                --muted: #a49fd0;
+                --gap: #0a0818;
+                --glass: rgba(255, 255, 255, .07);
+                --edge: rgba(255, 255, 255, .22);
+                --m1: rgba(124, 58, 237, .38);
+                --m2: rgba(14, 165, 233, .25);
+                --m3: rgba(244, 63, 94, .2)
+            }
+        }
+
+        :root[data-theme="dark"] {
+            --bg: #0a0818;
+            --ink: #f1eeff;
+            --muted: #a49fd0;
+            --gap: #0a0818;
+            --glass: rgba(255, 255, 255, .07);
+            --edge: rgba(255, 255, 255, .22);
+            --m1: rgba(124, 58, 237, .38);
+            --m2: rgba(14, 165, 233, .25);
+            --m3: rgba(244, 63, 94, .2)
+        }
+
+        html,
+        body {
+            margin: 0;
+            min-height: 100%;
+            color: var(--ink);
+            font-family: Outfit, "Segoe UI", Arial, sans-serif
+        }
+
+        /* body {
+            background: radial-gradient(600px 420px at 12% 8%, var(--m1), transparent 70%), radial-gradient(560px 420px at 92% 30%, var(--m2), transparent 70%), radial-gradient(620px 460px at 40% 100%, var(--m3), transparent 70%), var(--bg);
+            background-attachment: fixed
+        } */
+
+        main {
+            /* max-width: 660px; */
+            margin: 0 auto;
+            /* padding: 20px 16px 28px; */
+            text-align: center
+        }
+
+        h1 {
+            margin: 4px 0 2px;
+            font-size: clamp(22px, 5vw, 30px);
+            font-weight: 700;
+            letter-spacing: -.02em;
+            background: linear-gradient(90deg, #6366f1, #d946ef 50%, #f97316);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent
+        }
+
+        .sub {
+            margin: 0 0 10px;
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 500
+        }
+
+        svg {
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+            overflow: visible
+        }
+
+        text {
+            font-weight: 600;
+            text-anchor: middle;
+            pointer-events: none
+        }
+
+        g[tabindex] {
+            outline: none;
+            /* cursor: pointer; */
+            transform-box: fill-box;
+            transform-origin: center;
+            transition: transform .25s cubic-bezier(.2, .8, .2, 1), filter .25s ease
+        }
+
+        .pill rect {
+            fill: var(--glass);
+            stroke: var(--edge);
+            stroke-width: 1.5;
+            transition: fill .25s, stroke .25s
+        }
+
+        .pill text {
+            font-size: 16px;
+            fill: var(--ink)
+        }
+
+        /* .pill:hover,
+        .pill:focus-visible {
+            transform: translateY(-5px);
+            filter: drop-shadow(0 10px 14px rgba(99, 102, 241, .35))
+        } */
+
+        /* .pill:hover rect,
+        .pill:focus-visible rect {
+            stroke: #818cf8;
+            fill: rgba(129, 140, 248, .22)
+        } */
+
+        .tier path {
+            stroke: var(--gap);
+            stroke-width: 5;
+            stroke-linejoin: round
+        }
+
+        .tier .gl {
+            fill: url(#gloss);
+            stroke: none
+        }
+
+        .tier text {
+            font-size: 16px;
+            fill: #fff;
+            paint-order: stroke;
+            stroke: rgba(0, 0, 0, .28);
+            stroke-width: 2.5px;
+            stroke-linejoin: round;
+            letter-spacing: .01em
+        }
+
+        .tier {
+            animation: rise .7s cubic-bezier(.2, .8, .2, 1) backwards;
+            animation-delay: calc(var(--i)*70ms)
+        }
+
+        .tier:hover,
+        .tier:focus-visible {
+            transform: scale(1.06);
+            filter: brightness(1.1) drop-shadow(0 0 16px var(--c))
+        }
+
+        .rim ellipse.o {
+            fill: url(#rimg);
+            stroke: var(--edge);
+            stroke-width: 2
+        }
+
+        .rim ellipse.i {
+            fill: rgba(10, 8, 40, .28)
+        }
+
+        .side text {
+            font-size: 16px;
+            font-weight: 600;
+            text-anchor: middle;
+            fill: var(--ink)
+        }
+
+        .side line {
+            stroke: url(#ul);
+            stroke-width: 3;
+            stroke-linecap: round
+        }
+
+        #cap {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin: 14px auto 0;
+            padding: 9px 18px;
+            border-radius: 999px;
+            background: var(--glass);
+            border: 1px solid var(--edge);
+            font-size: 16px;
+            font-weight: 600;
+            min-height: 22px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px)
+        }
+
+        #cap b {
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #6366f1, #d946ef);
+            color: #fff;
+            display: none
+        }
+
+        #cap.on b {
+            display: inline
+        }
+
+        @keyframes rise {
+            from {
+                opacity: 0;
+                transform: translateY(18px)
+            }
+        }
+
+        @media (prefers-reduced-motion:reduce) {
+            .tier {
+                animation: none
+            }
+
+            g[tabindex] {
+                transition: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <svg viewBox="0 0 610 625" role="img" aria-label="Lead management funnel">
+            <defs>
+                <linearGradient id="t0" x1="0" x2="1">
+                    <stop offset="0" stop-color="#4f46e5" />
+                    <stop offset=".45" stop-color="#818cf8" />
+                    <stop offset="1" stop-color="#4f46e5" />
+                </linearGradient>
+                <linearGradient id="t1" x1="0" x2="1">
+                    <stop offset="0" stop-color="#2563eb" />
+                    <stop offset=".45" stop-color="#38bdf8" />
+                    <stop offset="1" stop-color="#2563eb" />
+                </linearGradient>
+                <linearGradient id="t2" x1="0" x2="1">
+                    <stop offset="0" stop-color="#0d9488" />
+                    <stop offset=".45" stop-color="#34d399" />
+                    <stop offset="1" stop-color="#0d9488" />
+                </linearGradient>
+                <linearGradient id="t3" x1="0" x2="1">
+                    <stop offset="0" stop-color="#16a34a" />
+                    <stop offset=".45" stop-color="#bef264" />
+                    <stop offset="1" stop-color="#16a34a" />
+                </linearGradient>
+                <linearGradient id="t4" x1="0" x2="1">
+                    <stop offset="0" stop-color="#0284c7" />
+                    <stop offset=".45" stop-color="#6366f1" />
+                    <stop offset="1" stop-color="#0284c7" />
+                </linearGradient>
+                <linearGradient id="t5" x1="0" x2="1">
+                    <stop offset="0" stop-color="#7c3aed" />
+                    <stop offset=".45" stop-color="#e879f9" />
+                    <stop offset="1" stop-color="#7c3aed" />
+                </linearGradient>
+                <linearGradient id="t6" x1="0" x2="1">
+                    <stop offset="0" stop-color="#ea580c" />
+                    <stop offset=".45" stop-color="#fdba74" />
+                    <stop offset="1" stop-color="#ea580c" />
+                </linearGradient>
+                <linearGradient id="t7" x1="0" x2="1">
+                    <stop offset="0" stop-color="#e11d48" />
+                    <stop offset=".45" stop-color="#fb7185" />
+                    <stop offset="1" stop-color="#e11d48" />
+                </linearGradient>
+                <linearGradient id="t8" x1="0" x2="1">
+                    <stop offset="0" stop-color="#d97706" />
+                    <stop offset=".45" stop-color="#fde047" />
+                    <stop offset="1" stop-color="#d97706" />
+                </linearGradient>
+                <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#fff" stop-opacity=".38" />
+                    <stop offset=".55" stop-color="#fff" stop-opacity="0" />
+                    <stop offset="1" stop-color="#000" stop-opacity=".18" />
+                </linearGradient>
+                <linearGradient id="rimg" x1="0" x2="1">
+                    <stop offset="0" stop-color="#4f46e5" />
+                    <stop offset=".5" stop-color="#e0e7ff" />
+                    <stop offset="1" stop-color="#4f46e5" />
+                </linearGradient>
+                <linearGradient id="ul" x1="0" x2="1">
+                    <stop offset="0" stop-color="#6366f1" />
+                    <stop offset="1" stop-color="#f97316" />
+                </linearGradient>
+            </defs>
+            <g class="pill" tabindex="0" data-label="campaign Marking" data-n="IN">
+                <rect x="150" y="5" width="150" height="58" rx="29" /><text x="225.0" y="39">campaign Marking</text>
+            </g>
+            <g class="pill" tabindex="0" data-label="Leads" data-n="IN">
+                <rect x="306" y="5" width="150" height="58" rx="29" /><text x="381.0" y="39">Leads</text>
+            </g>
+            <g class="pill" tabindex="0" data-label="Vendors List" data-n="IN">
+                <rect x="72" y="82" width="146" height="58" rx="29" /><text x="145.0" y="116">Vendors List</text>
+            </g>
+            <g class="pill" tabindex="0" data-label="Current Customers" data-n="IN">
+                <rect x="232" y="82" width="148" height="58" rx="29" /><text x="306.0" y="116">Current Customers</text>
+            </g>
+            <g class="pill" tabindex="0" data-label="Event Marketing" data-n="IN">
+                <rect x="394" y="82" width="150" height="58" rx="29" /><text x="469.0" y="116">Event Marketing</text>
+            </g>
+            <g class="tier" style="--i:0;--c:#818cf8" tabindex="0" data-n="01" data-label="Communication tracking">
+                <path d="M148.0,208 Q324.0,236 500.0,208 L484.1,272 Q324.7,300 165.4,272 Z" fill="url(#t0)" />
+                <path class="gl" d="M148.0,208 Q324.0,236 500.0,208 L484.1,272 Q324.7,300 165.4,272 Z" /><text x="324.4"
+                    y="258">Communication tracking</text>
+            </g>
+            <g class="tier" style="--i:1;--c:#38bdf8" tabindex="0" data-n="02" data-label="Generated Leads">
+                <path d="M165.4,272 Q324.7,300 484.1,272 L473.4,315 Q325.2,343 177.1,315 Z" fill="url(#t1)" />
+                <path class="gl" d="M165.4,272 Q324.7,300 484.1,272 L473.4,315 Q325.2,343 177.1,315 Z" /><text x="325.0"
+                    y="312">Generated Leads</text>
+            </g>
+            <g class="tier" style="--i:2;--c:#34d399" tabindex="0" data-n="03" data-label="Qualified Leads">
+                <path d="M177.1,315 Q325.2,343 473.4,315 L463.1,356 Q325.7,384 188.3,356 Z" fill="url(#t2)" />
+                <path class="gl" d="M177.1,315 Q325.2,343 473.4,315 L463.1,356 Q325.7,384 188.3,356 Z" /><text x="325.5"
+                    y="354">Qualified Leads</text>
+            </g>
+            <g class="tier" style="--i:3;--c:#bef264" tabindex="0" data-n="04" data-label="Matched &amp; New Leads">
+                <path d="M188.3,356 Q325.7,384 463.1,356 L453.7,394 Q326.1,422 198.6,394 Z" fill="url(#t3)" />
+                <path class="gl" d="M188.3,356 Q325.7,384 463.1,356 L453.7,394 Q326.1,422 198.6,394 Z" /><text x="325.9"
+                    y="393">Matched &amp; New Leads</text>
+            </g>
+            <g class="tier" style="--i:4;--c:#6366f1" tabindex="0" data-n="05" data-label="Scoring">
+                <path d="M198.6,394 Q326.1,422 453.7,394 L443.5,435 Q326.6,463 209.7,435 Z" fill="url(#t4)" />
+                <path class="gl" d="M198.6,394 Q326.1,422 453.7,394 L443.5,435 Q326.6,463 209.7,435 Z" /><text x="326.4"
+                    y="432">Scoring</text>
+            </g>
+            <g class="tier" style="--i:5;--c:#e879f9" tabindex="0" data-n="06" data-label="Distribution">
+                <path d="M209.7,435 Q326.6,463 443.5,435 L432.3,480 Q327.1,508 222.0,480 Z" fill="url(#t5)" />
+                <path class="gl" d="M209.7,435 Q326.6,463 443.5,435 L432.3,480 Q327.1,508 222.0,480 Z" /><text x="326.9"
+                    y="476">Distribution</text>
+            </g>
+            <g class="tier" style="--i:6;--c:#fdba74" tabindex="0" data-n="07" data-label="Sales Qualified">
+                <path d="M222.0,480 Q327.1,508 432.3,480 L420.8,526 Q327.7,554 234.5,526 Z" fill="url(#t6)" />
+                <path class="gl" d="M222.0,480 Q327.1,508 432.3,480 L420.8,526 Q327.7,554 234.5,526 Z" /><text x="327.4"
+                    y="521">Sales Qualified</text>
+            </g>
+            <g class="tier" style="--i:7;--c:#fb7185" tabindex="0" data-n="08" data-label="Sales">
+                <path d="M234.5,526 Q327.7,554 420.8,526 L410.4,568 Q328.1,596 245.9,568 Z" fill="url(#t7)" />
+                <path class="gl" d="M234.5,526 Q327.7,554 420.8,526 L410.4,568 Q328.1,596 245.9,568 Z" /><text x="327.9"
+                    y="565">Sales</text>
+            </g>
+            <g class="tier" style="--i:8;--c:#fde047" tabindex="0" data-n="09" data-label="Business">
+                <path d="M245.9,568 Q328.1,596 410.4,568 L400.9,606 Q328.6,634 256.3,606 Z" fill="url(#t8)" />
+                <path class="gl" d="M245.9,568 Q328.1,596 410.4,568 L400.9,606 Q328.6,634 256.3,606 Z" /><text x="328.4"
+                    y="605">Business</text>
+            </g>
+            <g class="rim">
+                <ellipse class="o" cx="324" cy="208" rx="176" ry="26" />
+                <ellipse class="i" cx="324" cy="211" rx="150" ry="17" />
+            </g>
+            <g class="side"><text x="90" y="305">Qualified Leads</text>
+                <line x1="93" y1="315" x2="173" y2="315" />
+            </g>
+            <g class="side"><text x="132" y="447">Opportunities</text>
+                <line x1="132" y1="457" x2="208" y2="457" />
+            </g>
+            <g class="side"><text x="172" y="572">Business</text>
+                <line x1="163" y1="582" x2="238" y2="582" />
+            </g>
+        </svg>
+        <div id="cap" aria-live="polite"><b></b><span>Hover or tap a stage</span></div>
+    </main>
+    <script>
+        const cap = document.getElementById("cap"), bx = cap.querySelector("b"), tx = cap.querySelector("span"), d = "Hover or tap a stage";
+        const on = e => { bx.textContent = e.dataset.n === "IN" ? "Source" : e.dataset.n + " / 09"; tx.textContent = e.dataset.label; cap.classList.add("on") }, off = () => { tx.textContent = d; cap.classList.remove("on") };
+        document.querySelectorAll("[data-label]").forEach(e => {
+            e.addEventListener("mouseenter", () => on(e)); e.addEventListener("focus", () => on(e)); e.addEventListener("click", () => on(e));
+            e.addEventListener("mouseleave", off); e.addEventListener("blur", off);
+        });
+    </script>
+</body>
+
+</html>

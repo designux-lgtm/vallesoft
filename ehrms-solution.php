@@ -39,8 +39,8 @@
                             <li class="scroll-animation">It manages the entire information of the Employees from the time they are recruited till the time they leave the company.</li>
                         </ul>
                     </div>
-                    <div class="mb-5 row justify-between ">
-                        <div class="scroll-animation scroll-left col-md-7 space-y-3">
+                    <div class=" row justify-between ">
+                        <div class="scroll-animation scroll-left col-md-6 space-y-3">
                             <h4 class="font-display font-semibold scroll-animation">We help our client to:</h4>
                             <ul class="list-disc list-outside ml-4">
                                 <li class="scroll-animation">Developing Manpower Planning </li>
@@ -68,15 +68,15 @@
                                 <li class="scroll-animation">Easy to manage and handling at any user level.</li>
                             </ul>
                         </div>
-                        <div class="scroll-animation scroll-right col-md-4">
+                        <div class="scroll-animation scroll-right col-md-5">
                             <img class="w-100" src="assets/images/Payroll-and-HR-Solutions.jpg" alt="">
                         </div>
                     </div>
-                    <div class="row justify-between ">
-                        <div class="col-md-7 scroll-animation scroll-left">
+                    <div class="row  justify-between ">
+                        <div class="col-md-6 scroll-animation scroll-left">
                             <img class="w-100" src="assets/images/oracle-hcm-cloud-core-capabilities.jpg" alt="">
                         </div>
-                        <div class="col-md-4 space-y-3 scroll-animation scroll-right">
+                        <div class="col-md-5 space-y-3 scroll-animation scroll-right">
                             <h4 class="font-display font-semibold "> Benefits  of our HRMS & Payroll Software Solution</h4>
                             <ul class="list-disc list-outside ml-4">
                                 <li class="scroll-animation">All HR processes from candidate entry till employee exit are fully automated.</li>

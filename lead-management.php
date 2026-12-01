@@ -21,9 +21,9 @@
 
     <section class="mb-5">
         <div class=" max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="row  grid grid-cols-1 lg:grid-cols-[1.15fr,1fr] gap-12 lg:gap-16 ">
+            <div class="row  grid grid-cols-1 lg:grid-cols-[1.15fr,1fr] justify-between gap-12">
 
-                <div class="col-md-7 scroll-animation scroll-left">
+                <div class="col-md-5 scroll-animation scroll-left">
                     <div class="space-y-4">
                         <h4 class="font-display font-semibold scroll-animation">Lead Management System(LMS)</h4>
                         <p class="scroll-animation">Our Lead management Software fill the gap between marketing and sales. It's a customer acquisition process which identifies potential buyers (leads), educates them, engages with them, and when the leads are considered qualified, get passed from marketing to sales it used to track the lead.
@@ -32,7 +32,7 @@
                     </div>
                     <div class="mt-6 space-y-4 text-foreground/85 leading-relaxed">
                         <ul class="list-disc list-outside ml-4">
-                            <li class="scroll-animation">Leads :  Prospecting and qualifying leads</li>
+                            <li class="scroll-animation">Leads : Prospecting and qualifying leads</li>
                             <li class="scroll-animation">Opportunities : Managing opportunities and keeping track of the stages of deal closure</li>
                             <li class="scroll-animation">Communication tracking :Managing and tracking communications between salespeople and customers</li>
                             <li class="scroll-animation">Product database : Maintaining a database of product information</li>
@@ -40,9 +40,28 @@
                         </ul>
                     </div>
                 </div>
+                <style>
+                    .iframe-container {
+                        width: 100%;
+                        height: 80vh;
+                        text-decoration: none;
+                    }
+
+                    .iframe-container iframe {
+                        width: 100%;
+                        height: 100%;
+                        display: block;
+                    }
+                </style>
                 <div class=" relative col-md-4" style="opacity: 1; transform: none;">
-                    <div class="scroll-animation scroll-right">
-                        <img src="assets/images/lms-diagram002.png" alt="" class="">
+                    <div class="scroll-animation scroll-right iframe-container">
+                        <!-- <img src="assets/images/lms-diagram002.png" alt="" class=""> -->
+                        <iframe
+                            src="assets/iframe/Lead Management Funnel (1).html"
+                            width="100%"
+                            height="100%"
+                            frameborder="0">
+                        </iframe>
                     </div>
 
                 </div>
@@ -59,5 +78,5 @@
 
 
 </div>
- 
+
 <?php include 'includes/footer.php'; ?>

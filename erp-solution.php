@@ -113,7 +113,7 @@
                 <div class="group relative h-full" style="opacity: 1; transform: none;">
                     <div class="scroll-animation scroll-right">
 
-                        <img class="w-100" src="assets/images/agile-project-management-development-methodology-infographic-agile-software-development-lifecycle-process-sprints-illustration-agile-development-diagram-vector.jpg" alt="">
+                        <img class="w-100" src="assets/images/erp_soluiton_img_ft.jpg" alt="">
 
 
                     </div>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>School Management Solution</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&display=swap">
+    <style>
+        .ring {
+            transform-origin: center center;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        #cap {
+            pointer-events: none;
+        }
+
+        :root {
+            box-sizing: border-box;
+            padding-top: env(safe-area-inset-top, 0px);
+            padding-bottom: env(safe-area-inset-bottom, 0px);
+            --bg: #f2f8ff;
+            --ink: #10243d;
+            --muted: #5d7391;
+            --ring: #f2f8ff;
+            --glass: rgba(255, 255, 255, .6);
+            --edge: rgba(14, 116, 144, .25);
+            --m1: rgba(34, 211, 238, .38);
+            --m2: rgba(99, 102, 241, .28);
+            --m3: rgba(52, 211, 153, .28)
+        }
+
+        @media (prefers-color-scheme:dark) {
+            :root:not([data-theme="light"]) {
+                --bg: #06121f;
+                --ink: #e8f4ff;
+                --muted: #8fb0cf;
+                --ring: #06121f;
+                --glass: rgba(255, 255, 255, .07);
+                --edge: rgba(255, 255, 255, .22);
+                --m1: rgba(8, 145, 178, .4);
+                --m2: rgba(79, 70, 229, .3);
+                --m3: rgba(16, 185, 129, .2)
+            }
+        }
+
+        :root[data-theme="dark"] {
+            --bg: #06121f;
+            --ink: #e8f4ff;
+            --muted: #8fb0cf;
+            --ring: #06121f;
+            --glass: rgba(255, 255, 255, .07);
+            --edge: rgba(255, 255, 255, .22);
+            --m1: rgba(8, 145, 178, .4);
+            --m2: rgba(79, 70, 229, .3);
+            --m3: rgba(16, 185, 129, .2)
+        }
+
+        html,
+        body {
+            margin: 0;
+            min-height: 100%;
+
+            color: var(--ink);
+            font-family: Outfit, "Segoe UI", Arial, sans-serif
+        }
+
+
+        main {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 20px 16px 28px;
+            text-align: center
+        }
+
+        h1 {
+            margin: 4px 0 2px;
+            font-size: clamp(22px, 5vw, 32px);
+            font-weight: 700;
+            letter-spacing: -.02em;
+            background: linear-gradient(90deg, #0891b2, #6366f1 55%, #10b981);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent
+        }
+
+        .sub {
+            margin: 0 0 10px;
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 500
+        }
+
+        svg {
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+            overflow: visible
+        }
+
+        .ring {
+            cursor: pointer;
+            outline: none;
+            transform-box: fill-box;
+            transform-origin: 50% 100%;
+            transition: transform .3s cubic-bezier(.2, .8, .2, 1), filter .3s ease;
+            animation: grow .8s cubic-bezier(.2, .8, .2, 1) backwards;
+            animation-delay: calc(var(--i)*90ms)
+        }
+
+        .ring circle {
+            stroke: var(--ring);
+            stroke-width: 7
+        }
+
+        .ring text {
+            font-size: 21px;
+            font-weight: 600;
+            fill: #fff;
+            text-anchor: middle;
+            pointer-events: none;
+            paint-order: stroke;
+            stroke: rgba(0, 0, 0, .22);
+            stroke-width: 2.5px;
+            stroke-linejoin: round
+        }
+
+        .ring.core text {
+            fill: #032a3a;
+            stroke: rgba(255, 255, 255, .35);
+            font-weight: 700;
+            font-size: 23px
+        }
+
+        .ring:hover,
+        .ring:focus-visible {
+            transform: scale(1.035);
+            filter: brightness(1.08) drop-shadow(0 0 18px var(--c))
+        }
+
+        .ring.dim {
+            filter: saturate(.55) brightness(.9)
+        }
+
+        #cap {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin: 14px auto 0;
+            padding: 9px 18px;
+            border-radius: 999px;
+            background: var(--glass);
+            border: 1px solid var(--edge);
+            font-size: 16px;
+            font-weight: 600;
+            min-height: 22px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px)
+        }
+
+        #cap b {
+            display: none;
+            font-size: 12px;
+            padding: 2px 9px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #0891b2, #6366f1);
+            color: #fff
+        }
+
+        #cap.on b {
+            display: inline
+        }
+
+        @keyframes grow {
+            from {
+                opacity: 0;
+                transform: scale(.6)
+            }
+        }
+
+        @media (prefers-reduced-motion:reduce) {
+            .ring {
+                animation: none;
+                transition: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <svg viewBox="0 0 820 800" role="img" aria-label="Nested circles showing five layers of school management">
+            <defs>
+                <radialGradient id="g5" cx=".3" cy=".25" r=".9">
+                    <stop offset="0" stop-color="#14b8a6" />
+                    <stop offset=".6" stop-color="#0891b2" />
+                    <stop offset="1" stop-color="#0e7490" />
+                </radialGradient>
+                <radialGradient id="g4" cx=".3" cy=".25" r=".95">
+                    <stop offset="0" stop-color="#3b82f6" />
+                    <stop offset=".6" stop-color="#1d4ed8" />
+                    <stop offset="1" stop-color="#1e3a8a" />
+                </radialGradient>
+                <radialGradient id="g3" cx=".3" cy=".25" r=".95">
+                    <stop offset="0" stop-color="#3b5bdb" />
+                    <stop offset=".6" stop-color="#1e3a8a" />
+                    <stop offset="1" stop-color="#0f1f4d" />
+                </radialGradient>
+                <radialGradient id="g2" cx=".3" cy=".25" r=".95">
+                    <stop offset="0" stop-color="#5eead4" />
+                    <stop offset=".55" stop-color="#14b8a6" />
+                    <stop offset="1" stop-color="#0f766e" />
+                </radialGradient>
+                <radialGradient id="g1" cx=".35" cy=".3" r=".85">
+                    <stop offset="0" stop-color="#ecfeff" />
+                    <stop offset=".5" stop-color="#67e8f9" />
+                    <stop offset="1" stop-color="#22d3ee" />
+                </radialGradient>
+            </defs>
+            <g class="ring" style="--i:0;--c:#22d3ee" tabindex="0" data-n="5" data-label="Total Solution">
+                <circle cx="395" cy="395" r="395" fill="url(#g5)" />
+                <text x="402" y="42">Total Solution (Academics</text><text x="402" y="69">Content +
+                    Co-Curricular</text><text x="402" y="96">Content + Campus Automation)</text>
+            </g>
+            <g class="ring" style="--i:1;--c:#60a5fa" tabindex="0" data-n="4"
+                data-label="Teaching &amp; self-learning tools">
+                <circle cx="487" cy="455" r="335" fill="url(#g4)" />
+                <text x="487" y="178">Teaching, self-learning</text><text x="487" y="206">tools for improving
+                    Co-</text><text x="487" y="234">curricular / Extra-curricular</text><text x="487"
+                    y="262">activities</text>
+            </g>
+            <g class="ring" style="--i:2;--c:#818cf8" tabindex="0" data-n="3"
+                data-label="Library &amp; Laboratory Automation">
+                <circle cx="480" cy="523" r="267" fill="url(#g3)" />
+                <text x="480" y="318">Library, Laboratory</text><text x="480" y="347">Automation</text>
+            </g>
+            <g class="ring" style="--i:3;--c:#5eead4" tabindex="0" data-n="2"
+                data-label="Smooth interactions between stakeholders">
+                <circle cx="475" cy="588" r="202" fill="url(#g2)" />
+                <text x="475" y="452">Smooth interactions</text><text x="475" y="481">between stakeholders</text>
+            </g>
+            <g class="ring core" style="--i:4;--c:#67e8f9" tabindex="0" data-n="1"
+                data-label="Core campus process automation">
+                <circle cx="487" cy="653" r="137" fill="url(#g1)" />
+                <text x="487" y="632">Core campus</text><text x="487" y="662">process</text><text x="487"
+                    y="692">automation</text>
+            </g>
+        </svg>
+        <div id="cap" aria-live="polite"><b></b><span>Hover or tap a layer</span></div>
+    </main>
+    <script>
+        const cap = document.getElementById("cap"), bx = cap.querySelector("b"), tx = cap.querySelector("span"), d = "Hover or tap a layer", rings = [...document.querySelectorAll(".ring")];
+        const on = e => { bx.textContent = "Layer " + e.dataset.n + " of 5"; tx.textContent = e.dataset.label; cap.classList.add("on") }, off = () => { tx.textContent = d; cap.classList.remove("on") };
+        rings.forEach(e => {
+            e.addEventListener("mouseenter", () => on(e)); e.addEventListener("focus", () => on(e)); e.addEventListener("click", () => on(e));
+            e.addEventListener("mouseleave", off); e.addEventListener("blur", off);
+        });
+    </script>
+</body>
+
+</html>
