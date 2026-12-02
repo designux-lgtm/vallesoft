@@ -391,6 +391,7 @@
                         alt="ValleSoft"
                         style="
                         "
+                        class="w-75"
                     >
 
                 </a>
@@ -1109,26 +1110,30 @@
 </script>
 
 <script>
-    const observer = new IntersectionObserver(
-        (entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    // Element screen par aane par animation
-                    entry.target.classList.add("show");
-                } else {
-                    // Screen se bahar jane par reset
-                    entry.target.classList.remove("show");
-                }
-            });
-        },
-        {
-            threshold: 0.2,
-        }
-    );
+document.addEventListener("DOMContentLoaded", function () {
+
+    const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+            } else {
+                entry.target.classList.remove("show");
+            }
+
+        });
+
+    }, {
+        threshold: 0.15,
+        rootMargin: "0px 0px -80px 0px"
+    });
 
     document.querySelectorAll(".scroll-animation").forEach((el) => {
         observer.observe(el);
     });
+
+});
 </script>
 
 <script>
@@ -1513,5 +1518,243 @@
 
     });
 </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+
+            const header = document.getElementById("vsHeader");
+            const navbar = document.getElementById("vsNavbar");
+            const drawer = document.getElementById("vsNavDrawer");
+            const toggle = document.getElementById("vsMenuToggle");
+            const close = document.getElementById("vsCloseBtn");
+            const backdrop = document.getElementById("vsBackdrop");
+
+            if (!header || !navbar || !drawer || !toggle || !backdrop) {
+                return;
+            }
+
+            const breakpoint = window.matchMedia("(max-width: 900px)");
+            const megaItems = drawer.querySelectorAll(".vs-has-mega");
+            const megaButtons = drawer.querySelectorAll(".vs-mega-trigger");
+
+            let previousFocus = null;
+            let scrollFrame = false;
+
+            // OPEN MOBILE DRAWER
+            function openDrawer() {
+
+                previousFocus = document.activeElement;
+
+                drawer.classList.add("is-open");
+                backdrop.classList.add("is-visible");
+
+                toggle.setAttribute("aria-expanded", "true");
+                toggle.setAttribute("aria-label", "Close navigation");
+
+                document.body.style.overflow = "hidden";
+
+                close?.focus();
+            }
+
+            // CLOSE MOBILE DRAWER
+            function closeDrawer() {
+
+                drawer.classList.remove("is-open");
+                backdrop.classList.remove("is-visible");
+
+                toggle.setAttribute("aria-expanded", "false");
+                toggle.setAttribute("aria-label", "Open navigation");
+
+                document.body.style.overflow = "";
+
+                closeAllMegaMenus();
+
+                if (previousFocus && previousFocus.isConnected) {
+                    previousFocus.focus();
+                }
+            }
+
+            // CLOSE ALL MEGA MENUS
+            function closeAllMegaMenus(except = null) {
+
+                megaItems.forEach(item => {
+
+                    if (item === except) return;
+
+                    item.classList.remove("is-open");
+
+                    const button = item.querySelector(".vs-mega-trigger");
+
+                    button?.setAttribute("aria-expanded", "false");
+
+                });
+            }
+
+            // OPEN / CLOSE MEGA MENU
+            megaButtons.forEach(button => {
+
+                button.addEventListener("click", function() {
+
+                    const parent = this.closest(".vs-has-mega");
+                    const isOpen = parent.classList.contains("is-open");
+
+                    // Only one open menu at a time
+                    closeAllMegaMenus(parent);
+
+                    parent.classList.toggle("is-open", !isOpen);
+
+                    this.setAttribute("aria-expanded", String(!isOpen));
+
+                });
+
+            });
+
+            // MOBILE HAMBURGER
+            toggle.addEventListener("click", function() {
+
+                if (drawer.classList.contains("is-open")) {
+                    closeDrawer();
+                } else {
+                    openDrawer();
+                }
+
+            });
+
+            // CLOSE BUTTON
+            close?.addEventListener("click", closeDrawer);
+
+            // BACKDROP CLICK
+            backdrop.addEventListener("click", closeDrawer);
+
+            // CLOSE AFTER CLICKING NAVIGATION LINK
+            drawer.querySelectorAll("a").forEach(link => {
+
+                link.addEventListener("click", function() {
+
+                    if (breakpoint.matches) {
+                        closeDrawer();
+                    }
+
+                });
+
+            });
+
+            // CLICK OUTSIDE TO CLOSE DESKTOP MEGA MENU
+            document.addEventListener("click", function(event) {
+
+                if (!event.target.closest(".vs-has-mega")) {
+                    closeAllMegaMenus();
+                }
+
+            });
+
+            // KEYBOARD ESCAPE
+            document.addEventListener("keydown", function(event) {
+
+                if (event.key === "Escape") {
+
+                    if (drawer.classList.contains("is-open")) {
+                        closeDrawer();
+                    } else {
+                        closeAllMegaMenus();
+                    }
+
+                }
+
+                // FOCUS TRAP FOR MOBILE DRAWER
+                if (
+                    event.key === "Tab" &&
+                    breakpoint.matches &&
+                    drawer.classList.contains("is-open")
+                ) {
+
+                    const focusable = [
+                        ...drawer.querySelectorAll(
+                            'a[href], button:not([disabled])'
+                        )
+                    ].filter(element => element.getClientRects().length > 0);
+
+                    if (!focusable.length) return;
+
+                    const first = focusable[0];
+                    const last = focusable[focusable.length - 1];
+
+                    if (
+                        event.shiftKey &&
+                        document.activeElement === first
+                    ) {
+                        event.preventDefault();
+                        last.focus();
+                    } else if (
+                        !event.shiftKey &&
+                        document.activeElement === last
+                    ) {
+                        event.preventDefault();
+                        first.focus();
+                    }
+
+                }
+
+            });
+
+            // CLOSE ON SCREEN SIZE CHANGE
+            breakpoint.addEventListener("change", function() {
+
+                closeDrawer();
+                closeAllMegaMenus();
+
+            });
+
+            // STICKY NAVBAR SHADOW
+            window.addEventListener("scroll", function() {
+
+                if (scrollFrame) return;
+
+                scrollFrame = true;
+
+                requestAnimationFrame(function() {
+
+                    navbar.classList.toggle(
+                        "is-scrolled",
+                        window.scrollY > 20
+                    );
+
+                    scrollFrame = false;
+
+                });
+
+            }, {
+                passive: true
+            });
+
+        });
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
 </body>
 </html>

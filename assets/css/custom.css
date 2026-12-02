@@ -1,4 +1,5 @@
 @import url('../fonts/css2.css');
+
 *,
 :before,
 :after {
@@ -1051,12 +1052,15 @@ p {
 .aspect-\[5\/5\] {
   aspect-ratio: 5/5;
 }
+
 .aspect-\[4\/5\] {
   aspect-ratio: 4/5;
 }
+
 .aspect-\[5\/4\] {
   aspect-ratio: 5/4;
 }
+
 .aspect-square {
   aspect-ratio: 1 / 1;
 }
@@ -5259,10 +5263,10 @@ p {
     padding-left: 4rem;
     padding-right: 4rem;
   }
-
+ 
   .lg\:px-8 {
-    padding-left: 2rem;
-    padding-right: 2rem;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
   }
 
   .lg\:py-20 {
@@ -6034,4 +6038,39 @@ p {
 
 .ml-5 {
   margin-left: 3rem;
+}
+
+
+
+@media (max-width: 768px) {
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  main {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .hero-video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+     left: 0px !important;
+  }
+
+  .animate-marquee {
+    max-width: 100%;
+  }
+
+  .marquee-container {
+    width: 100%;
+    overflow: hidden;
+  }
+
 }

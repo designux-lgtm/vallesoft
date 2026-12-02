@@ -72,7 +72,7 @@
             </div>
             <div class=" grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
                 <div class="scroll-animation scroll-left">
-                    <div class=" relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">01</span>
+                    <div class=" relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden h-100" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">01</span>
                         <div class="relative ">
                             <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/15 to-primary/5 border border-primary/20 flex items-center justify-center">
                                 <!-- <svg xmlns="      " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house w-7 h-7 text-primary">
@@ -94,7 +94,7 @@
                     </div>
                 </div>
                 <div class="scroll-animation">
-                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">02</span>
+                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden h-100" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">02</span>
                         <div class="relative">
                             <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/15 to-primary/5 border border-primary/20 flex items-center justify-center">
 
@@ -113,7 +113,7 @@
                     </div>
                 </div>
                 <div class="scroll-animation scroll-right">
-                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">03</span>
+                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden h-100" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">03</span>
                         <div class="relative">
                             <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/15 to-primary/5 border border-primary/20 flex items-center justify-center">
 
@@ -131,7 +131,7 @@
                     </div>
                 </div>
                 <div class="scroll-animation scroll-left">
-                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">04</span>
+                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden h-100" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">04</span>
                         <div class="relative">
                             <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/15 to-primary/5 border border-primary/20 flex items-center justify-center">
 
@@ -147,7 +147,7 @@
                 </div>
 
                 <div class="scroll-animation">
-                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">05</span>
+                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden h-100" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">05</span>
                         <div class="relative">
                             <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/15 to-primary/5 border border-primary/20 flex items-center justify-center">
 
@@ -161,7 +161,7 @@
                     </div>
                 </div>
                 <div class="scroll-animation scroll-right">
-                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">06</span>
+                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden h-100" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">06</span>
                         <div class="relative">
                             <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/15 to-primary/5 border border-primary/20 flex items-center justify-center">
 
@@ -176,7 +176,7 @@
                     </div>
                 </div>
                 <div class="scroll-animation scroll-left">
-                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">07</span>
+                    <div class="relative p-7 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden h-100" style="opacity: 1; transform: none;"><span aria-hidden="true" class="absolute -top-2 right-6 font-display font-bold text-[6rem] leading-none text-primary/10 select-none">07</span>
                         <div class="relative">
                             <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/15 to-primary/5 border border-primary/20 flex items-center justify-center">
 
