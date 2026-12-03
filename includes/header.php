@@ -128,18 +128,7 @@ function isNavActive($pages, $currentPage)
 
         /* NAVBAR */
 
-        .vs-navbar {
-            position: relative;
-            background: rgba(255, 255, 255, .96);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-bottom: 1px solid var(--vs-border);
-            transition: box-shadow var(--vs-transition);
-        }
 
-        .vs-navbar.is-scrolled {
-            box-shadow: 0 8px 30px -12px rgba(16, 26, 43, .20);
-        }
 
         .vs-navbar-inner {
             height: 72px;

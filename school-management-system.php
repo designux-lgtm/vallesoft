@@ -52,9 +52,9 @@
                             }
                         </style>
                         <div class="col-md-4 scroll-animation scroll-right">
-                            <!-- <img class="w-75" src="assets/images/RJenkins_AI101blog.jpg" alt=""> -->
+                            
                             <div class="scroll-animation scroll-right iframe-container">
-                                <!-- <img src="assets/images/lms-diagram002.png" alt="" class=""> -->
+                                
                                 <iframe
                                     src="assets/iframe/School Management Solution.html"
                                     width="100%"

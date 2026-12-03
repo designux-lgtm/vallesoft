@@ -27,7 +27,7 @@
 
                         <div style="background: #e03337;">
                             <span aria-hidden="true" class="  font-display font-bold text-[6rem]  text-primary/10 ">
-                                <img class="w-48 pl-2" src="assets/images/95ee145596f56c0a699a1371a0c70151.jpg" alt="">
+                                <img class="w-48 pl-2" src="assets/images/Kotak-bank-logo.jpg" alt="">
                             </span>
                         </div>
 

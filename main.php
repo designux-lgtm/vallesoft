@@ -56,20 +56,7 @@
 
   }
 </style>
-<style>
-  .background {
-    width: 100%;
-    /* min-height: 600px; */
 
-    background-image: url("assets/images/background_image_main.jpg");
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center center;
-    background-attachment: scroll;
-    background-color: #f5f8ff;
-    align-items: center;
-  }
-</style>
 <style>
   * {
     margin: 0;
@@ -229,9 +216,32 @@
 
 
 
+  /* 80% Zoom */
+  @media (min-width: 1700px) {
+    .hero-video {
+      position: absolute;
+      inset: 0;
+      /* width: 100%; */
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: -2;
+      left: 535px !important;
+    }
+
+    /* Left-side text */
+    .hero-content {
+      width: 100%;
+      max-width: 730px;
+      padding: 90px 0 90px 20%;
+      position: relative;
+      z-index: 1;
+      animation: fadeUp 1s ease both;
+    }
+  }
 
   /* 90% zoom - wider viewport */
-  @media (min-width: 1450px) {
+  @media (min-width: 1450px) and (max-width: 1699px) {
     .hero-video {
       position: absolute;
       inset: 0;
@@ -682,7 +692,7 @@
 
 
 
-<section class="video-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<section class="video-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5">
 
   <div class="video-box ">
 
@@ -1413,66 +1423,7 @@
     </div>
   </div>
 </section>
-<!-- <section class="scroll-animation  border-y border-border bg-background py-3 px-4 mb-5">
-  <div class="slider-wrapper max-w-7xl mx-auto overflow-hidden scrollbar-none">
-    <div class="owl-demo-6">
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px" src="assets/images/clogo-4.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px" src="assets/images/action-aid-lg.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px" src="assets/images/lephone.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px; height:86px;" src="assets/images/colorbar.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img class="p-1" style="width: 150px; height:86px;" src="assets/images/b&wssc.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px; height:86px;" src="assets/images/sos_children.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px; height:86px;" src="assets/images/plan_international.png" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px; height:86px;" src="assets/images/hans_cultural_centre.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px; height:86px;" src="assets/images/navjyoti.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img class="p-1" style="width: 150px; height:86px;" src="assets/images/khushii.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img class="p-1" style="width: 150px; height:86px;" src="assets/images/dccw.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px; height:86px;" src="assets/images/end-aids-ind.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px; height:86px;" src="assets/images/c-logo-2.png" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px; height:86px; object-fit:contain;" src="assets/images/head_masters.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img style="width: 150px; height:86px; object-fit:contain;" src="assets/images/alive_wellness_clinics.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img class="p-1" style="width: 150px; height:86px; object-fit:contain;" src="assets/images/orane_international.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img class="p-1" style="width: 150px; height:86px;" src="assets/images/literacy_india.jpg" alt="" />
-      </div>
-      <div class="item flex items-center gap-2.5 text-muted-foreground whitespace-nowrap">
-        <img class="p-1" style="width: 150px; height:86px;" src="assets/images/india_vision_foundation.jpg" alt="" />
-      </div>
-    </div>
-  </div>
-</section> -->
+
 
 <style>
   .logo-box {

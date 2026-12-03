@@ -95,7 +95,7 @@
                         <div class="col-md-8">
                             <div class="video-box video-effect">
                                 <video autoplay muted loop playsinline>
-                                    <source src="assets/images/aa.mp4" type="video/mp4">
+                                    <source src="assets/images/vscrm-dashboard.mp4" type="video/mp4">
                                 </video>
                                 <div class="shine"></div>
                             </div>
@@ -379,7 +379,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-[1fr,1.1fr] gap-12 lg:gap-16">
                 <div class="relative" style="opacity: 1; transform: none;">
                     <div class="scroll-animation scroll-left">
-                        <img src="assets/images/1_SBH_Y5t32ixv8C_F1MVYzA.png" alt="" class="">
+                        <img src="assets/images/client-care.png" alt="" class="">
                     </div>
 
                 </div>
@@ -427,9 +427,7 @@
                     </div>
                 </div>
                 <div class="relative col-md-3" style="opacity: 1; transform: none;">
-                    <!-- <div class="scroll-animation scroll-right">
-                        <img src="assets/images/images.png" alt="" class="">
-                    </div> -->
+
                     <div class="scroll-animation">
                         <img src="assets/images/image_thumb (1).png" alt="" class="">
                     </div>

@@ -55,7 +55,7 @@
                 </style>
                 <div class=" relative col-md-4" style="opacity: 1; transform: none;">
                     <div class="scroll-animation scroll-right iframe-container">
-                        <!-- <img src="assets/images/lms-diagram002.png" alt="" class=""> -->
+                    
                         <iframe
                             src="assets/iframe/Lead Management Funnel (1).html"
                             width="100%"

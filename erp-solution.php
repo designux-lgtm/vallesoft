@@ -113,7 +113,7 @@
                 <div class="group relative h-full" style="opacity: 1; transform: none;">
                     <div class="scroll-animation scroll-right">
 
-                        <img class="w-100" src="assets/images/erp_soluiton_img_ft.jpg" alt="">
+                        <img class="w-100" src="assets/images/erp_soluiton.jpg" alt="">
 
 
                     </div>
@@ -124,7 +124,7 @@
     <section>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5">
             <div class="scroll-animation">
-                <img src="assets/images/how-education-gcc-functions-are-evolving-from-execution-to-strategic-ownership.png" alt="">
+                <img class="w-100" src="assets/images/chart.png" alt="">
             </div>
         </div>
     </section>

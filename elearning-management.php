@@ -50,7 +50,7 @@
                             </div>
                         </div>
                         <div class="col-md-5 scroll-animation scroll-right">
-                            <img class="w-100 rounded-5" src="assets/images/Empowering-startups_v1-01-1024x1024.png" alt="">
+                            <img class="w-100 rounded-5" src="assets/images/Empowering-startups.png" alt="">
                         </div>
                     </div>
                     <div class="space-y-3">

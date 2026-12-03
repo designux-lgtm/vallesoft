@@ -1,378 +1,180 @@
 <?php include 'includes/header.php'; ?>
+
+<?php
+$certificates = [
+    [
+        'img'   => 'certificate-1.jpg',
+        'label' => 'Certification of Incorporation:',
+        'title' => 'CIN : U72900DL2003PTC122622',
+        'desc'  => 'Incorporated : 14,October,2003',
+        'modal' => 'Certification of Incorporation',
+        'anim'  => 'scroll-left',
+    ],
+    [
+        'img'   => 'certificate-2.jpg',
+        'label' => 'Certificate of Permanent Account Number:',
+        'title' => 'PAN: AABCV7890F',
+        'desc'  => 'Incorporated : 14,October,2003',
+        'modal' => 'Certificate of Permanent Account Number',
+        'anim'  => '',
+    ],
+    [
+        'img'   => 'certificate-3.jpg',
+        'label' => '',
+        'title' => 'UAM N.o: DL08E0010812',
+        'desc'  => '',
+        'modal' => 'Udyog Aadhaar Registration',
+        'anim'  => 'scroll-right',
+    ],
+    [
+        'img'   => 'certificate-6.jpg',
+        'label' => 'Certificate of GST',
+        'title' => 'GSTIN : 07AABCV7890F1Z0',
+        'desc'  => 'Incorporated : 26,June,2017',
+        'modal' => 'Certificate of GST',
+        'anim'  => 'scroll-left',
+    ],
+    [
+        'img'   => 'certificate-4.jpg',
+        'label' => 'Certificate of NSIC',
+        'title' => 'UAM: DL08E0010812',
+        'desc'  => 'No. : NSIC/GP/NTO/2019/0036756',
+        'modal' => 'Certificate of NSIC',
+        'anim'  => '',
+    ],
+    [
+        'img'   => 'certificate-5.jpg',
+        'label' => 'Certificate of Government Purchase Enlistment',
+        'title' => 'Valid from : 10,May,2019<br>Valid up to : 09,May,2021',
+        'desc'  => 'Monetary Limit : 57 Lakhs.',
+        'modal' => 'Certificate of Government Purchase Enlistment',
+        'anim'  => 'scroll-right',
+    ],
+    [
+        'img'   => 'ISO-IEC-27001-2013-VS-Design.png',
+        'label' => '',
+        'title' => 'ISO 27001:2013',
+        'desc'  => 'Certificate Number: 2023022157',
+        'modal' => 'ISO 27001:2013 - Certificate of Registration',
+        'anim'  => 'scroll-left',
+    ],
+    [
+        'img'   => 'ISO-9001-2015-VS-Design.png',
+        'label' => '',
+        'title' => 'ISO 9001:2015',
+        'desc'  => 'Certificate Number: 2023022155',
+        'modal' => 'ISO 9001:2015 - Certificate of Registration',
+        'anim'  => '',
+    ],
+];
+?>
+
 <div class="min-h-screen flex flex-col bg-background">
+
     <div class="mb-5 relative overflow-hidden isolate bg-secondary text-secondary-foreground">
-
-
         <div class="relative z-10">
-            <img class="w-100" src="assets/images/Certification.jpg" alt="">
-            <!-- <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
-                    style="position: absolute; z-index: 99999; bottom: 0px;">
-                    <div style="opacity: 1; transform: none;">
-                        <h1 class="font-display font-bold text-white text-4xl md:text-5xl lg:text-6xl leading-[1.05] mt-6 max-w-3xl mx-auto">About us
-                            <span class="gradient-text">right</span></h1>
-                    </div>
-                </div> -->
+            <img class="w-100" src="assets/images/Certification.jpg" alt="Certifications">
         </div>
     </div>
+
     <style>
-        .post-section .nav-link {
-            color: #282828;
-            margin-bottom: 10px;
-            border-bottom: solid 1px #282828;
-        }
+        /* ====== MODAL FIX: navbar ke upar + center ====== */
+        .modal            { z-index: 200000 !important; }
+        .modal-backdrop   { z-index: 199999 !important; }
 
-        .post-section .nav-tabs .nav-item {
+        .cert-modal .modal-dialog { margin: 1rem auto; }
+        .cert-modal .modal-content { border-radius: 14px; overflow: hidden; }
+        .cert-modal .modal-body { padding: 0; text-align: center; background: #f5f5f5; }
+        /* .cert-modal .modal-body img {
             width: 100%;
+            height: auto;
+            max-height: 80vh;
+            object-fit: contain;
+            display: block;
+        } */
+
+        /* Mobile */
+        @media (max-width: 575.98px) {
+            .cert-modal .modal-dialog { margin: .75rem; max-width: calc(100% - 1.5rem); }
+            .cert-modal .modal-title  { font-size: 14px; }
+            /* .cert-modal .modal-body img { max-height: 70vh; } */
         }
-
-        .post-section .nav-tabs .nav-item.show .nav-link,
-        .nav-tabs .nav-link.active {
-            color: #ffffff;
-            background-color: #ffa100;
-            border-color: #dee2e6 #dee2e6 #fff;
+        /* Tablet */
+        @media (min-width: 576px) and (max-width: 991.98px) {
+            .cert-modal .modal-dialog { max-width: 90%; }
         }
-
-        .post-section .tab-content .tab-pane h3 {
-            background: #ffa100;
-            color: #fff;
-            margin-bottom: 0px;
-            padding: 30px 15px;
-        }
-
-        .post-section .tab-content .and-dvp {
-            background: #e9e9f6;
-            display: inline-block;
-
-            box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
-            position: relative;
-            width: 100%;
-            padding: 15px 20px;
+        /* Desktop */
+        @media (min-width: 992px) {
+            .cert-modal .modal-dialog { max-width: 850px; }
         }
     </style>
+
     <section class="mb-5">
         <div class="post-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Button trigger modal -->
 
+            <!-- Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 auto-rows-[220px] gap-5">
+                <?php foreach ($certificates as $i => $c): ?>
+                <a class="min-h-[220px]" href="javascript:void(0)" role="button"
+                   data-bs-toggle="modal" data-bs-target="#certModal<?= $i ?>">
+                    <div class="scroll-animation <?= $c['anim'] ?> relative h-full overflow-hidden rounded-2xl group cursor-pointer bg-secondary">
+                        <img src="assets/images/<?= $c['img'] ?>" alt="<?= htmlspecialchars($c['modal']) ?>" loading="lazy"
+                             class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-110">
+                        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-secondary via-secondary/70 to-transparent"></div>
+                        <div aria-hidden="true" class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                             style="background: radial-gradient(80% 60% at 100% 0%, rgba(255, 171, 26, 0.35), transparent 65%);"></div>
 
-
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 auto-rows-[220px] gap-5" style="transform: none; transform-origin: 50% 50% 0px;">
-                <a class="min-h-[220px]" style="opacity: 1; transform: none; transform-origin: 50% 50% 0px;" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
-                    <div class="scroll-animation scroll-left relative h-full overflow-hidden rounded-2xl group cursor-pointer bg-secondary" >
-                        <img src="assets/images/certificate-1.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-110">
-                        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-secondary via-secondary/70 to-transparent">
-                        </div>
-                        <div aria-hidden="true" class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(80% 60% at 100% 0%, rgba(255, 171, 26, 0.35), transparent 65%);">
-                        </div>
                         <div class="absolute top-4 left-4 z-10">
                             <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-white/10 text-white border border-white/15 backdrop-blur-md">Certificate</span>
                         </div>
+
                         <span class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/10 border border-white/15 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                            <svg    width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right w-4 h-4">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                 stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
                                 <path d="M7 7h10v10"></path>
                                 <path d="M7 17 17 7"></path>
                             </svg>
                         </span>
+
                         <div class="relative h-full flex flex-col justify-end p-6 z-10">
-                            <p class="text-white/60 text-xs uppercase   mb-2">Certification of Incorporation:</p>
-                            <p class="font-display font-semibold text-white mb-2 leading-tight">CIN : U72900DL2003PTC122622</p>
-                            <p class="text-white/75 text-sm leading-relaxed max-h-0 group-hover:max-h-32 overflow-hidden transition-all duration-500 ease-out">Incorporated : 14,October,2003</p>
+                            <p class="text-white/60 text-xs uppercase mb-2"><?= $c['label'] ?></p>
+                            <p class="font-display font-semibold text-white mb-2 leading-tight"><?= $c['title'] ?></p>
+                            <p class="text-white/75 text-sm leading-relaxed max-h-0 group-hover:max-h-32 overflow-hidden transition-all duration-500 ease-out"><?= $c['desc'] ?></p>
                         </div>
                     </div>
                 </a>
-                <a class="min-h-[220px] " style="opacity: 1; transform: none; transform-origin: 50% 50% 0px;" data-bs-toggle="modal" data-bs-target="#staticBackdrop1">
-                    <div class="scroll-animation relative h-full overflow-hidden rounded-2xl group cursor-pointer bg-secondary">
-                        <img src="assets/images/certificate-2.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-110">
-                        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-secondary via-secondary/70 to-transparent">
-                        </div>
-                        <div aria-hidden="true" class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(80% 60% at 100% 0%, rgba(255, 171, 26, 0.35), transparent 65%);">
-                        </div>
-                        <div class="absolute top-4 left-4 z-10">
-                            <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-white/10 text-white border border-white/15 backdrop-blur-md">Certificate</span>
-                        </div>
-                        <span class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/10 border border-white/15 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                            <svg    width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right w-4 h-4">
-                                <path d="M7 7h10v10"></path>
-                                <path d="M7 17 17 7"></path>
-                            </svg>
-                        </span>
-                        <div class="relative h-full flex flex-col justify-end p-6 z-10">
-                            <p class="text-white/60 text-xs uppercase   mb-2">Certificate of Permanent Account Number:</p>
-                            <p class="font-display font-semibold text-white mb-2 leading-tight">PAN: AABCV7890F</p>
-                            <p class="text-white/75 text-sm leading-relaxed max-h-0 group-hover:max-h-32 overflow-hidden transition-all duration-500 ease-out">Incorporated : 14,October,2003</p>
-                        </div>
-                    </div>
-                </a>
-                <a class="min-h-[220px] " style="opacity: 1; transform: none; transform-origin: 50% 50% 0px;" data-bs-toggle="modal" data-bs-target="#staticBackdrop2">
-                    <div class="scroll-animation scroll-right relative h-full overflow-hidden rounded-2xl group cursor-pointer bg-secondary">
-                        <img src="assets/images/certificate-3.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-110">
-                        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-secondary via-secondary/70 to-transparent">
-                        </div>
-                        <div aria-hidden="true" class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(80% 60% at 100% 0%, rgba(255, 171, 26, 0.35), transparent 65%);">
-                        </div>
-                        <div class="absolute top-4 left-4 z-10">
-                            <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-white/10 text-white border border-white/15 backdrop-blur-md">Certificate</span>
-                        </div>
-                        <span class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/10 border border-white/15 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                            <svg    width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right w-4 h-4">
-                                <path d="M7 7h10v10"></path>
-                                <path d="M7 17 17 7"></path>
-                            </svg>
-                        </span>
-                        <div class="relative h-full flex flex-col justify-end p-6 z-10">
-                            <p class="text-white/60 text-xs uppercase  mb-2"></p>
-                            <p class="font-display font-semibold text-white mb-2 leading-tight">UAM N.o: DL08E0010812</p>
-                            <p class="text-white/75 text-sm leading-relaxed max-h-0 group-hover:max-h-32 overflow-hidden transition-all duration-500 ease-out"></p>
-                        </div>
-                    </div>
-                </a>
-
-
-
-
-                <a class="min-h-[220px] " style="opacity: 1; transform: none; transform-origin: 50% 50% 0px;" data-bs-toggle="modal" data-bs-target="#staticBackdrop3">
-                    <div class="scroll-animation scroll-left relative h-full overflow-hidden rounded-2xl group cursor-pointer bg-secondary">
-                        <img src="assets/images/certificate-6.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-110">
-                        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-secondary via-secondary/70 to-transparent">
-                        </div>
-                        <div aria-hidden="true" class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(80% 60% at 100% 0%, rgba(255, 171, 26, 0.35), transparent 65%);">
-                        </div>
-                        <div class="absolute top-4 left-4 z-10">
-                            <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-white/10 text-white border border-white/15 backdrop-blur-md">Certificate</span>
-                        </div>
-                        <span class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/10 border border-white/15 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                            <svg    width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right w-4 h-4">
-                                <path d="M7 7h10v10"></path>
-                                <path d="M7 17 17 7"></path>
-                            </svg>
-                        </span>
-                        <div class="relative h-full flex flex-col justify-end p-6 z-10">
-                            <p class="text-white/60 text-xs uppercase   mb-2">Certificate of GST</p>
-                            <p class="font-display font-semibold text-white mb-2 leading-tight">GSTIN : 07AABCV7890F1Z0</p>
-                            <p class="text-white/75 text-sm leading-relaxed max-h-0 group-hover:max-h-32 overflow-hidden transition-all duration-500 ease-out">Incorporated : 26,June,2017</p>
-                        </div>
-                    </div>
-                </a>
-                <a class="min-h-[220px] " style="opacity: 1; transform: none; transform-origin: 50% 50% 0px;" data-bs-toggle="modal" data-bs-target="#staticBackdrop4">
-                    <div class="scroll-animation relative h-full overflow-hidden rounded-2xl group cursor-pointer bg-secondary">
-                        <img src="assets/images/certificate-4.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-110">
-                        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-secondary via-secondary/70 to-transparent">
-                        </div>
-                        <div aria-hidden="true" class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(80% 60% at 100% 0%, rgba(255, 171, 26, 0.35), transparent 65%);">
-                        </div>
-                        <div class="absolute top-4 left-4 z-10">
-                            <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-white/10 text-white border border-white/15 backdrop-blur-md">Certificate</span>
-                        </div>
-                        <span class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/10 border border-white/15 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                            <svg    width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right w-4 h-4">
-                                <path d="M7 7h10v10"></path>
-                                <path d="M7 17 17 7"></path>
-                            </svg>
-                        </span>
-                        <div class="relative h-full flex flex-col justify-end p-6 z-10">
-                            <p class="text-white/60 text-xs uppercase   mb-2">Certificate of NSIC</p>
-                            <p class="font-display font-semibold text-white mb-2 leading-tight">UAM: DL08E0010812</p>
-                            <p class="text-white/75 text-sm leading-relaxed max-h-0 group-hover:max-h-32 overflow-hidden transition-all duration-500 ease-out">No. : NSIC/GP/NTO/2019/0036756</p>
-                        </div>
-                    </div>
-                </a>
-                <a class="min-h-[220px] " style="opacity: 1; transform: none; transform-origin: 50% 50% 0px;" data-bs-toggle="modal" data-bs-target="#staticBackdrop5">
-                    <div class="scroll-animation scroll-right relative h-full overflow-hidden rounded-2xl group cursor-pointer bg-secondary">
-                        <img src="assets/images/certificate-5.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-110">
-                        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-secondary via-secondary/70 to-transparent">
-                        </div>
-                        <div aria-hidden="true" class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(80% 60% at 100% 0%, rgba(255, 171, 26, 0.35), transparent 65%);">
-                        </div>
-                        <div class="absolute top-4 left-4 z-10">
-                            <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-white/10 text-white border border-white/15 backdrop-blur-md">Certificate</span>
-                        </div>
-                        <span class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/10 border border-white/15 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                            <svg    width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right w-4 h-4">
-                                <path d="M7 7h10v10"></path>
-                                <path d="M7 17 17 7"></path>
-                            </svg>
-                        </span>
-                        <div class="relative h-full flex flex-col justify-end p-6 z-10">
-                            <p class="text-white/60 text-xs uppercase   mb-2">Certificate of Government Purchase Enlistment</p>
-                            <p class="font-display font-semibold text-white mb-2">Valid from : 10,May,2019<br>Valid up to : 09,May,2021</p>
-                            <p class="text-white/75 text-sm leading-relaxed max-h-0 group-hover:max-h-32 overflow-hidden transition-all duration-500 ease-out">Monetary Limit : 57 Lakhs.</p>
-                        </div>
-                    </div>
-                </a>
-
-
-
-
-                <a class="min-h-[220px] " style="opacity: 1; transform: none; transform-origin: 50% 50% 0px;" data-bs-toggle="modal" data-bs-target="#staticBackdrop6">
-                    <div class="scroll-animation scroll-left relative h-full overflow-hidden rounded-2xl group cursor-pointer bg-secondary">
-                        <img src="assets/images/ISO-IEC-27001-2013-VS-Design.png" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-110">
-                        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-secondary via-secondary/70 to-transparent">
-                        </div>
-                        <div aria-hidden="true" class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(80% 60% at 100% 0%, rgba(255, 171, 26, 0.35), transparent 65%);">
-                        </div>
-                        <div class="absolute top-4 left-4 z-10">
-                            <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-white/10 text-white border border-white/15 backdrop-blur-md">Certificate</span>
-                        </div>
-                        <span class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/10 border border-white/15 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                            <svg    width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right w-4 h-4">
-                                <path d="M7 7h10v10"></path>
-                                <path d="M7 17 17 7"></path>
-                            </svg>
-                        </span>
-                        <div class="relative h-full flex flex-col justify-end p-6 z-10">
-                            <p class="text-white/60 text-xs uppercase   mb-2"></p>
-                            <p class="font-display font-semibold text-white leading-tight mb-2">ISO 27001:2013</p>
-                            <p class="text-white/75 text-sm leading-relaxed max-h-0 group-hover:max-h-32 overflow-hidden transition-all duration-500 ease-out">Certificate Number: 2023022157</p>
-                        </div>
-                    </div>
-                </a>
-                <a class="min-h-[220px] " style="opacity: 1; transform: none; transform-origin: 50% 50% 0px;" data-bs-toggle="modal" data-bs-target="#staticBackdrop7">
-                    <div class="scroll-animation relative h-full overflow-hidden rounded-2xl group cursor-pointer bg-secondary">
-                        <img src="assets/images/ISO-9001-2015-VS-Design.png" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-110">
-                        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-secondary via-secondary/70 to-transparent">
-                        </div>
-                        <div aria-hidden="true" class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(80% 60% at 100% 0%, rgba(255, 171, 26, 0.35), transparent 65%);">
-                        </div>
-                        <div class="absolute top-4 left-4 z-10">
-                            <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-white/10 text-white border border-white/15 backdrop-blur-md">Certificate</span>
-                        </div>
-                        <span class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/10 border border-white/15 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                            <svg    width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right w-4 h-4">
-                                <path d="M7 7h10v10"></path>
-                                <path d="M7 17 17 7"></path>
-                            </svg>
-                        </span>
-                        <div class="relative h-full flex flex-col justify-end p-6 z-10">
-                            <p class="text-white/60 text-xs uppercase   mb-2"></p>
-                            <p class="font-display font-semibold text-white leading-tight mb-2">ISO 9001:2015</p>
-                            <p class="text-white/75 text-sm leading-relaxed max-h-0 group-hover:max-h-32 overflow-hidden transition-all duration-500 ease-out">Certificate Number: 2023022155</p>
-                        </div>
-                    </div>
-                </a>
+                <?php endforeach; ?>
             </div>
-            <!-- Modal -->
-            <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
-                <div class="modal-dialog modal-lg">
+
+            <!-- Modals -->
+            <?php foreach ($certificates as $i => $c): ?>
+            <div class="modal fade cert-modal" id="certModal<?= $i ?>" tabindex="-1"
+                 aria-labelledby="certModalLabel<?= $i ?>" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
                     <div class="modal-content">
                         <div class="modal-header">
-                            <h6 class="modal-title fw-bold" id="staticBackdropLabel">Certification of Incorporation:</h6>
-
+                            <h6 class="modal-title fw-bold" id="certModalLabel<?= $i ?>"><?= htmlspecialchars($c['modal']) ?></h6>
                             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                         </div>
                         <div class="modal-body">
-                            <img src="assets/images/certificate-1.jpg" alt="">
-                        </div>
-                        <!-- <div class="modal-footer">
-                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                        </div> -->
-                    </div>
-                </div>
-            </div>
-            <div class="modal fade" id="staticBackdrop1" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel1" aria-hidden="true">
-                <div class="modal-dialog modal-lg">
-                    <div class="modal-content">
-                        <div class="modal-header">
-                            <h6 class="modal-title fw-bold" id="staticBackdropLabel">Certificate of Permanent Account Number:</h6>
-                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                        </div>
-                        <div class="modal-body">
-                            <img src="assets/images/certificate-2.jpg" alt="">
+                            <img src="assets/images/<?= $c['img'] ?>" alt="<?= htmlspecialchars($c['modal']) ?>">
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="modal fade" id="staticBackdrop2" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel2" aria-hidden="true">
-                <div class="modal-dialog modal-lg">
-                    <div class="modal-content">
-                        <div class="modal-header">
-                            <h6 class="modal-title fw-bold" id="staticBackdropLabel2">Udyog Aadhaar Registration</h6>
-                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                        </div>
-                        <div class="modal-body">
-                            <img src="assets/images/certificate-3.jpg" alt="">
-                        </div>
+            <?php endforeach; ?>
 
-                    </div>
-                </div>
-            </div>
-
-
-
-
-            <div class="modal fade" id="staticBackdrop3" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel3" aria-hidden="true">
-                <div class="modal-dialog modal-lg">
-                    <div class="modal-content">
-                        <div class="modal-header">
-                            <h6 class="modal-title fw-bold" id="staticBackdropLabel3">Certificate of GST</h6>
-                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                        </div>
-                        <div class="modal-body">
-                            <img src="assets/images/certificate-6.jpg" alt="">
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-            <div class="modal fade" id="staticBackdrop4" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel4" aria-hidden="true">
-                <div class="modal-dialog modal-lg">
-                    <div class="modal-content">
-                        <div class="modal-header">
-                            <h6 class="modal-title fw-bold" id="staticBackdropLabel4">Certificate of GST</h6>
-                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                        </div>
-                        <div class="modal-body">
-                            <img src="assets/images/certificate-4.jpg" alt="">
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-            <div class="modal fade" id="staticBackdrop5" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel5" aria-hidden="true">
-                <div class="modal-dialog modal-lg">
-                    <div class="modal-content">
-                        <div class="modal-header">
-                            <h6 class="modal-title fw-bold" id="staticBackdropLabel5">Certificate of Government Purchase Enlistment</h6>
-                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                        </div>
-                        <div class="modal-body">
-                            <img src="assets/images/certificate-5.jpg" alt="">
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-
-
-
-            <div class="modal fade" id="staticBackdrop6" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel6" aria-hidden="true">
-                <div class="modal-dialog modal-lg">
-                    <div class="modal-content">
-                        <div class="modal-header">
-                            <h6 class="modal-title fw-bold" id="staticBackdropLabel6">Certificate of Registration</h6>
-                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                        </div>
-                        <div class="modal-body">
-                            <img src="assets/images/ISO-IEC-27001-2013-VS-Design.png" alt="">
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="modal fade" id="staticBackdrop7" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel7" aria-hidden="true">
-                <div class="modal-dialog modal-lg">
-                    <div class="modal-content">
-                        <div class="modal-header">
-                            <h6 class="modal-title fw-bold" id="staticBackdropLabel7">Certificate of Registration</h6>
-                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                        </div>
-                        <div class="modal-body">
-                            <img src="assets/images/ISO-9001-2015-VS-Design.png" alt="">
-                        </div>
-                    </div>
-                </div>
-            </div>
         </div>
     </section>
 </div>
 
- 
+<script>
+    // Modals ko <body> mein shift karo, taaki navbar/parent stacking context unhe na dabaye
+    document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.cert-modal').forEach(function (modal) {
+            document.body.appendChild(modal);
+        });
+    });
+</script>
+
 <?php include 'includes/footer.php'; ?>
