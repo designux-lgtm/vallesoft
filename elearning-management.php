@@ -53,7 +53,7 @@
                             <img class="w-100 rounded-5" src="assets/images/Empowering-startups.png" alt="">
                         </div>
                     </div>
-                    <div class="space-y-3">
+                    <div class="space-y-5">
                         <h4 class="font-display font-semibold scroll-animation">System Requirements Specification :</h4>
                         <div class="group relative h-full" style="opacity: 1; transform: none;">
                             <div class="scroll-animation relative h-full p-3 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden">

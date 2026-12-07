@@ -1085,7 +1085,7 @@
       <div class="group relative h-full" style="opacity: 1; transform: none">
         <a class="scroll-animation scroll-left relative block h-full p-7 rounded-2xl bg-card border border-border overflow-hidden card-hover hover:border-primary/40"
           href="erp-solution.php">
-          <img src="assets/images/ERP_solution.webp" alt="" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" style="filter: brightness(50%)" />
+          <img src="assets/images/erp_solution.webp" alt="" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" style="filter: brightness(50%)" />
           <div class="absolute inset-0 z-[1]" style="
                     background: linear-gradient(
                       to top,

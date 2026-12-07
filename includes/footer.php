@@ -86,7 +86,7 @@
                 <span class="font-display font-semibold text-sm tracking-wide text-white mb-5 block">Quick Link</span>
                 <nav class="flex flex-col gap-2.5">
                     <a class="group inline-flex items-center text-sm text-secondary-foreground/70 hover:text-primary transition-colors"
-                        href="main.php">
+                        href="index.php">
                         <span class="w-0 group-hover:w-3 transition-all duration-300 overflow-hidden">
                             <svg
                                    width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -378,7 +378,7 @@
             ">
 
                 <a
-                    href="main.php"
+                    href="index.php"
                     style="
                         display:inline-flex;
                         align-items:center;
@@ -409,7 +409,7 @@
                 <!-- HOME -->
 
                 <a
-                    href="main.php"
+                    href="index.php"
                     class="mobile-main-link"
                 >
                     <span>Home</span>
@@ -1399,12 +1399,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
         if (
             currentPage === "" ||
-            currentPage === "main.php" ||
+            currentPage === "index.php" ||
             currentPage === "index.php"
         ) {
 
             const home = nav.querySelector(
-                '.nav-link[href="main.php"]'
+                '.nav-link[href="index.php"]'
             );
 
             makeActive(home);

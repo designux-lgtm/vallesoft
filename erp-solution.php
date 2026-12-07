@@ -124,7 +124,7 @@
     <section>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5">
             <div class="scroll-animation">
-                <img class="w-100" src="assets/images/chart.png" alt="">
+                <img class="w-100" src="assets/images/chart.webp" alt="">
             </div>
         </div>
     </section>

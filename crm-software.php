@@ -74,8 +74,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div>
                 <div class="space-y-5" style="opacity: 1; transform: none;">
-                    <div class="row gap-12 justify-between">
-                        <div class="col-md-3">
+                    <div class="row justify-between">
+                        <div class="col-md-4 p-3">
                             <div class="space-y-3">
                                 <h4 class="font-display font-semibold scroll-animation">CRM - Customer Relationship Management</h4>
                                 <p class="scroll-animation">CRM, Customer Relationship Management Solution (VSCRM), a simple and effective solution with highly evolved methodology with addresses an organization's needs more relevant.
@@ -101,7 +101,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="space-y-3">
+                    <div class="space-y-5">
                         <h4 class="font-display font-semibold scroll-animation">We help our client to: </h4>
                         <div class="group relative h-full" style="opacity: 1; transform: none;">
                             <div class=" scroll-animation relative h-full p-3 rounded-2xl bg-card border border-border card-hover hover:border-primary/40 overflow-hidden">
@@ -212,7 +212,7 @@
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 gap-y-3 pt-4 border-t border-dashed border-border">
                             <div>
-                                <img class="w-100" src="assets/images/online-store-76.png" alt="">
+                                <img style="width: 125px;" src="assets/images/online-store-76.png" alt="">
                             </div>
                             <div>
                                 <ul class="">
@@ -266,7 +266,7 @@
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 gap-y-3 pt-4 border-t border-dashed border-border">
                             <div>
-                                <img class="w-75" src="assets/images/undraw_shopping-spree_h07u.png" alt="">
+                                <img style="height: 125px;" src="assets/images/undraw_shopping-spree_h07u.png" alt="">
                             </div>
                             <div>
                                 <ul class="">
@@ -327,7 +327,7 @@
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 gap-y-3 pt-4 border-t border-dashed border-border">
                             <div>
-                                <img class="w-100" src="assets/images/undraw_live-support_9y6n.png" alt="">
+                                <img style="width: 125px;" src="assets/images/undraw_live-support_9y6n.png" alt="">
                             </div>
                             <div>
                                 <ul class="">

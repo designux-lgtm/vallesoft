@@ -69,7 +69,7 @@
                             </ul>
                         </div>
                         <div class="scroll-animation scroll-right col-md-5">
-                            <img class="w-100" src="assets/images/Payroll-and-HR-Solutions.jpg" alt="">
+                            <img class="w-100" src="assets/images/Payroll-and-HR-Solutions.png" alt="">
                         </div>
                     </div>
                     <div class="row  justify-between ">

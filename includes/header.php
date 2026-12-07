@@ -784,7 +784,7 @@ function isNavActive($pages, $currentPage)
             <div class="vs-container vs-navbar-inner">
 
                 <!-- LOGO -->
-                <a href="main.php" class="vs-logo">
+                <a href="index.php" class="vs-logo">
                     <img
                         src="assets/images/logo-2.png"
                         alt="VallesSoft"
@@ -818,8 +818,8 @@ function isNavActive($pages, $currentPage)
                             <!-- HOME -->
                             <li class="vs-nav-item">
 
-                                <a href="main.php"
-                                    class="vs-nav-link <?= $currentPage === 'main.php' ? 'active' : '' ?>">
+                                <a href="index.php"
+                                    class="vs-nav-link <?= $currentPage === 'index.php' ? 'active' : '' ?>">
 
                                     Home
                                     <span class="vs-active-line"></span>

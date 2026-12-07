@@ -39,16 +39,16 @@
                         </p>
                     </div>
                 </div>
-                <div class=" relative col-md-3" style="opacity: 1; transform: none;">
-                    <div class="scroll-animation scroll-right relative aspect-[4/5] rounded-3xl overflow-hidden border border-border shadow-[0_30px_80px_-30px_hsl(222_47%_11%/0.3)]">
+                <div class=" col-md-5 " style="opacity: 1; transform: none;">
+                    <div class="scroll-animation scroll-right rounded-3xl overflow-hidden border border-border shadow-[0_30px_80px_-30px_hsl(222_47%_11%/0.3)]">
                         <img src="assets/images/conference-room.jpg"
                             alt=""
-                            class="absolute inset-0 w-full h-full object-cover">
+                            class=" inset-0 w-full h-full object-cover">
                     </div>
 
                 </div>
             </div>
-            <div class="mb-5 mt-6 space-y-4 text-foreground/85 leading-relaxed">
+            <div class="mb-5 mt-6 space-y-5 text-foreground/85 leading-relaxed">
                 <h5 class="scroll-animation mb-4 font-display font-semibold text-center">
                     We are a team of high skilled professionals, excel in their, domain and believe<br>in team work
                     and

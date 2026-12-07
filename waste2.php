@@ -802,7 +802,7 @@ function isNavActive($pages, $currentPage)
             <div class="vs-container vs-navbar-inner">
 
                 <!-- LOGO -->
-                <a href="main.php" class="vs-logo">
+                <a href="index.php" class="vs-logo">
                     <img
                         src="assets/images/logo-2.png"
                         alt="VallesSoft"
@@ -836,8 +836,8 @@ function isNavActive($pages, $currentPage)
                             <!-- HOME -->
                             <li class="vs-nav-item">
 
-                                <a href="main.php"
-                                    class="vs-nav-link <?= $currentPage === 'main.php' ? 'active' : '' ?>">
+                                <a href="index.php"
+                                    class="vs-nav-link <?= $currentPage === 'index.php' ? 'active' : '' ?>">
 
                                     Home
                                     <span class="vs-active-line"></span>
@@ -1506,14 +1506,14 @@ function isNavActive($pages, $currentPage)
         <div class="flex h-[68px] items-center justify-between gap-6">
 
           <div class="flex  gap-2.5 group">
-            <a href="main.php">
+            <a href="index.php">
               <img class="w-75" src="assets/images/logo-2.png" alt="" />
             </a>
           </div>
 
           <nav class="hidden md:flex items-center gap-1">
             <a class="nav-link relative px-3.5 py-2 rounded-lg text-sm font-medium transition-colors duration-200 text-foreground"
-              href="main.php">Home
+              href="index.php">Home
               <span class="active-line absolute left-3.5 right-3.5 -bottom-0.5 h-[2px] rounded-full bg-primary"></span>
             </a>
 
