@@ -1,54 +1,11 @@
 <?php include 'includes/header.php'; ?>
 <div class="min-h-screen flex flex-col bg-background">
     <div class="mb-5 relative overflow-hidden isolate bg-secondary text-secondary-foreground">
-
-
         <div class="relative z-10">
             <img class="w-100" src="assets/images/career.jpg" alt="">
-            <!-- <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
-                    style="position: absolute; z-index: 99999; bottom: 0px;">
-                    <div style="opacity: 1; transform: none;">
-                        <h1 class="font-display font-bold text-white text-4xl md:text-5xl lg:text-6xl leading-[1.05] mt-6 max-w-3xl mx-auto">About us
-                            <span class="gradient-text">right</span></h1>
-                    </div>
-                </div> -->
         </div>
     </div>
-    <style>
-        .post-section .nav-link {
-            color: #282828;
-            margin-bottom: 10px;
-            border-bottom: solid 1px #282828;
-        }
 
-        .post-section .nav-tabs .nav-item {
-            width: 100%;
-        }
-
-        .post-section .nav-tabs .nav-item.show .nav-link,
-        .nav-tabs .nav-link.active {
-            color: #ffffff;
-            background-color: #ffa100;
-            border-color: #dee2e6 #dee2e6 #fff;
-        }
-
-        .post-section .tab-content .tab-pane h3 {
-            background: #ffa100;
-            color: #fff;
-            margin-bottom: 0px;
-            padding: 30px 15px;
-        }
-
-        .post-section .tab-content .and-dvp {
-            background: #e9e9f6;
-            display: inline-block;
-
-            box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
-            position: relative;
-            width: 100%;
-            padding: 15px 20px;
-        }
-    </style>
     <section class="mb-5">
         <div class="post-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
@@ -363,20 +320,9 @@
 
         </div>
     </section>
-
-
 </div>
-
-
-
-
-
-
-
-
-
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+<script src="assets/js/jquery-3.6.0.min.js"></script>
+<script src="assets/js/popper.min.js"></script>
+<script src="assets/js/bootstrap.min.js"></script>
  
 <?php include 'includes/footer.php'; ?>

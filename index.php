@@ -1,287 +1,10 @@
 <?php include 'includes/header.php'; ?>
-<style>
-  .owl-demo-6 {
-    display: flex;
-    width: max-content;
-    gap: 75px;
-    cursor: grab;
-    user-select: none;
-    will-change: transform;
-    align-items: center;
-  }
-
-  .owl-demo-6:active {
-    cursor: grabbing;
-  }
-
-  .owl-demo-6 img {
-    pointer-events: none;
-    display: block;
-  }
-
-
-  .slider-wrapper {
-    width: 100%;
-    overflow: hidden;
-    position: relative;
-  }
-
-
-  .slider-card {
-    flex: 0 0 auto;
-    width: 250px;
-    height: 150px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    background: #f5f5f5;
-    border-radius: 12px;
-  }
-
-  /* Mobile */
-  @media (max-width: 768px) {
-
-    .owl-demo-6 {
-      gap: 12px;
-    }
-
-    .slider-card {
-      width: 200px;
-      height: 130px;
-    }
-
-
-
-  }
-</style>
-
-<style>
-  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
-
-
-
-  /* Main section */
-  .hero {
-    position: relative;
-    width: 100%;
-    min-height: 650px;
-    display: flex;
-    /* align-items: center; */
-    overflow: hidden;
-    isolation: isolate;
-    background: #070b18;
-  }
-
-  /* Video background */
-  .hero-video {
-    position: absolute;
-    inset: 0;
-    /* width: 100%; */
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    z-index: -2;
-    left: 312px;
-  }
-
-  /* Dark overlay */
-  .hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background:
-      linear-gradient(90deg,
-        rgba(5, 8, 22, 0.98) 0%,
-        rgba(5, 8, 22, 0.85) 35%,
-        rgba(5, 8, 22, 0.30) 75%,
-        rgba(5, 8, 22, 0.15) 100%);
-  }
-
-  /* Left-side text */
-  .hero-content {
-    width: 100%;
-    max-width: 720px;
-    padding: 90px 0 90px 8%;
-    position: relative;
-    z-index: 1;
-    animation: fadeUp 1s ease both;
-  }
-
-  .badge {
-    display: inline-block;
-    padding: 10px 16px;
-    margin-bottom: 24px;
-    border: 1px solid rgba(122, 151, 255, 0.4);
-    border-radius: 50px;
-    background: rgba(69, 100, 255, 0.12);
-    color: #b9caff;
-    font-size: 12px;
-    letter-spacing: 2px;
-  }
-
-
-
-  .buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-  }
-
-  .btn {
-    display: inline-block;
-    padding: 15px 24px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
-    transition: 0.3s ease;
-  }
-
-  .btn-primary {
-    color: #fff;
-    background: linear-gradient(110deg, #367cff, #8057f5);
-    box-shadow: 0 8px 28px rgba(74, 93, 255, 0.28);
-  }
-
-  .btn-primary:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 12px 35px rgba(74, 93, 255, 0.45);
-  }
-
-  .btn-secondary {
-    color: #fff;
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    background: rgba(255, 255, 255, 0.06);
-  }
-
-  .btn-secondary:hover {
-    background: rgba(255, 255, 255, 0.13);
-  }
-
-  @keyframes fadeUp {
-    from {
-      opacity: 0;
-      transform: translateY(25px);
-    }
-
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  /* Mobile responsive */
-  @media (max-width: 768px) {
-    .hero {
-      min-height: 650px;
-    }
-
-    .hero-content {
-      padding: 80px 7%;
-    }
-
-    /* .hero h1 {
-      font-size: clamp(36px, 9vw, 52px);
-      letter-spacing: -1px;
-    } */
-
-    /* .hero p {
-      font-size: 15px;
-    } */
-
-    .hero::before {
-      background: linear-gradient(90deg,
-          rgba(5, 8, 22, 0.9),
-          rgba(5, 8, 22, 0.65));
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .hero-content {
-      animation: none;
-    }
-
-    .btn {
-      transition: none;
-    }
-  }
-
-
-
-
-  /* 80% Zoom */
-  @media (min-width: 1700px) {
-    .hero-video {
-      position: absolute;
-      inset: 0;
-      /* width: 100%; */
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      z-index: -2;
-      left: 535px !important;
-    }
-
-    /* Left-side text */
-    .hero-content {
-      width: 100%;
-      max-width: 730px;
-      padding: 90px 0 90px 20%;
-      position: relative;
-      z-index: 1;
-      animation: fadeUp 1s ease both;
-    }
-  }
-
-  /* 90% zoom - wider viewport */
-  @media (min-width: 1450px) and (max-width: 1699px) {
-    .hero-video {
-      position: absolute;
-      inset: 0;
-      /* width: 100%; */
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      z-index: -2;
-      left: 430px;
-    }
-  }
-
-  /* 110% zoom - smaller viewport */
-  @media (max-width: 1300px) {
-    .hero {
-      position: relative;
-      width: 100%;
-      min-height: 580px;
-      display: flex;
-      /* align-items: center; */
-      overflow: hidden;
-      isolation: isolate;
-      background: #070b18;
-    }
-  }
-</style>
 <div class="min-h-screen flex flex-col bg-background">
-
   <div class="hero ">
     <div class="">
-      <video
-        class="hero-video"
-        autoplay
-        muted
-        playsinline
-        preload="auto"
-        poster="video-poster.jpg">
+      <video class="hero-video" autoplay muted playsinline preload="auto" poster="video-poster.jpg">
         <source src="assets/images/CRM-Dashboard.mp4" type="video/mp4">
       </video>
-
       <div class="hero-content">
         <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase bg-white/5 text-primary border border-[#ffffff1a]">
           <span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse-glow">
@@ -320,50 +43,6 @@
           </a>
         </div>
       </div>
-      <!-- <div style="opacity: 1; transform: none">
-        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase bg-white/5 text-primary border border-[#ffffff1a]">
-          <span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse-glow">
-          </span>
-          <a href="Corporate_profile_vs_design_worx_pvt_ltd_fy_23-24.pdf" target="_blank"><span
-              class="fa fa-file-text-o"></span> Download Corporate
-            Profile
-          </a>
-        </span>
-        <h1 class="font-display font-bold text-white text-4xl sm:text-5xl lg:text-[3.75rem] leading-[1.05] mt-6">
-          All Your Customers
-          <span class="gradient-text">One Powerful CRM.</span>
-        </h1>
-        <p class="mt-6 text-lg text-white/75 max-w-xl leading-relaxed">
-          We build custom software, websites, mobile applications, CRM,
-          ERP, eCommerce solutions, and digital marketing services that
-          help businesses streamline operations, improve productivity,
-          and achieve sustainable growth.
-        </p>
-        <div class="mt-9 flex flex-col sm:flex-row gap-3">
-          <a href="#contact">
-            <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 shadow rounded-md h-12 px-6 text-base font-semibold bg-primary text-primary-foreground hover:bg-primary/90 ring-glow active:scale-[0.98]"> Get Started
-              <svg     width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="lucide lucide-arrow-right ml-2 w-4 h-4">
-                <path d="M5 12h14"></path>
-                <path d="m12 5 7 7-7 7"></path>
-              </svg>
-            </button>
-          </a>
-          <a href="tel:+15551234567">
-            <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border shadow-sm rounded-md h-12 px-6 text-base font-semibold bg-white/5 text-white border-white/15 hover:bg-white/10 hover:text-white">
-              <svg     width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="lucide lucide-phone mr-2 w-4 h-4">
-                <path
-                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                </path>
-              </svg>
-              011-46073938
-            </button>
-          </a>
-        </div>
-      </div> -->
     </div>
   </div>
 
@@ -519,255 +198,27 @@
     </div>
   </div>
 </section>
-
-
-
-
-<style>
-  /* MAIN SECTION */
-  .video-section {
-    width: 100%;
-    padding: 40px 15px;
-    background: #ffffff;
-  }
-
-  /* VIDEO OUTER CONTAINER */
-  .video-box {
-    width: 100%;
-    /* max-width: 1100px; */
-    height: 600px;
-    margin: auto;
-    position: relative;
-    overflow: hidden;
-    border-radius: 18px;
-    background: #050b18;
-    isolation: isolate;
-    box-shadow: 0 15px 50px rgba(0, 30, 80, 0.20);
-  }
-
-  /* BACKGROUND VIDEO */
-  .background-video {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    z-index: 0;
-  }
-
-  /* DARK GRADIENT OVERLAY */
-  .video-overlay {
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    background: linear-gradient(135deg,
-        rgba(2, 10, 30, 0.45),
-        rgba(0, 70, 150, 0.15),
-        rgba(2, 10, 30, 0.55));
-  }
-
-  /* FOREGROUND VIDEO FRAME */
-  .main-video-frame {
-    position: absolute;
-    width: 76%;
-    /* height: 82%; */
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    z-index: 2;
-
-    overflow: hidden;
-    border-radius: 14px;
-
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.45);
-
-    box-shadow:
-      0 20px 60px rgba(0, 0, 0, 0.45),
-      0 0 35px rgba(0, 130, 255, 0.25);
-
-    backdrop-filter: blur(8px);
-  }
-
-  /* MAIN VIDEO */
-  .main-video-frame video {
-    width: 100%;
-    /* height: 100%; */
-    display: block;
-    object-fit: contain;
-    object-position: center;
-    background: #050b18;
-  }
-
-  /* FRAME LIGHT EFFECT */
-  .main-video-frame::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: inherit;
-    z-index: 3;
-    pointer-events: none;
-  }
-
-  /* ANIMATED SHINE */
-  .shine {
-    position: absolute;
-    top: -20%;
-    left: -70%;
-    width: 35%;
-    height: 140%;
-
-    z-index: 4;
-    pointer-events: none;
-
-    background: linear-gradient(100deg,
-        transparent,
-        rgba(255, 255, 255, 0.08),
-        rgba(255, 255, 255, 0.30),
-        rgba(190, 225, 255, 0.12),
-        transparent);
-
-    transform: skewX(-20deg);
-    animation: glassShine 6s ease-in-out infinite;
-  }
-
-  @keyframes glassShine {
-
-    0%,
-    15% {
-      left: -70%;
-    }
-
-    75%,
-    100% {
-      left: 140%;
-    }
-  }
-
-  /* RESPONSIVE TABLET */
-  @media (max-width: 768px) {
-
-    .video-box {
-      height: 360px;
-    }
-
-    .main-video-frame {
-      width: 88%;
-      height: 75%;
-    }
-  }
-
-  /* RESPONSIVE MOBILE */
-  @media (max-width: 480px) {
-
-    .video-section {
-      padding: 20px 10px;
-    }
-
-    .video-box {
-      height: 260px;
-      border-radius: 12px;
-    }
-
-    .main-video-frame {
-      width: 92%;
-      height: 72%;
-      border-radius: 9px;
-    }
-  }
-</style>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <section class="video-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5">
-
   <div class="video-box ">
-
-    <!-- BACKGROUND VIDEO -->
-    <video
-      class="background-video"
-      autoplay
-      muted
-      loop
-      playsinline
-      preload="metadata">
-
-      <source
-        src="assets/images/background.mp4"
-        type="video/mp4">
-
+    <video class="background-video" autoplay muted loop playsinline preload="metadata">
+      <source src="assets/images/background.mp4" type="video/mp4">
     </video>
-
-    <!-- DARK OVERLAY -->
     <div class="video-overlay"></div>
-
-    <!-- MAIN FOREGROUND VIDEO -->
     <div class="main-video-frame">
-
-      <video
-        autoplay
-        muted
-        loop
-        playsinline
-        preload="metadata">
-
-        <source
-          src="assets/images/ValleSoft_video_1080p_optimized.mp4"
-          type="video/mp4">
-
+      <video autoplay muted loop playsinline preload="metadata">
+        <source src="assets/images/ValleSoft_video_1080p_optimized.mp4" type="video/mp4">
       </video>
-
     </div>
-
-    <!-- SHINE ANIMATION -->
     <div class="shine"></div>
 
   </div>
-
 </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <section class="mb-5 bg-background">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="scroll-animation flex flex-col items-center text-center max-w-3xl mx-auto">
-      <!-- <span
-                            class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5 border bg-accent text-accent-foreground border-primary/20">
-                            <span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse-glow"></span>
-                            What we do
-                        </span> -->
-
       <h2 class="font-display font-bold leading-[1.05] mb-4 text-3xl md:text-4xl lg:text-[2.75rem] text-foreground">
         Services
       </h2>
-
       <p class="text-base md:text-lg leading-relaxed max-w-2xl text-muted-foreground">
         Pioneers in accelerating, innovating, and implementing technology
         driven services.
@@ -781,15 +232,6 @@
           <div class="relative flex items-start justify-between mb-6">
             <div class="relative">
               <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/15 to-primary/5 border border-primary/20 flex items-center justify-center group-hover:from-primary/25 group-hover:to-primary/10 transition-all duration-300">
-                <!-- <svg     width="24" height="24"
-                                                viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                                stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
-                                                class="lucide lucide-house w-6 h-6 text-primary">
-                                                <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
-                                                <path
-                                                    d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
-                                                </path>
-                                            </svg> -->
                 <svg width="24" height="24" viewBox="0 0 23 23" fill="none" stroke="currentColor"
                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
                   class="lucide lucide-house w-6 h-6 text-primary">
@@ -1019,8 +461,7 @@
 </section>
 <section class="mb-5 bg-background">
   <div class="scroll-animation max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div
-      class="grid grid-cols-2 md:grid-cols-3 gap-y-8 py-5 px-3 rounded-2xl border border-border bg-card/80 backdrop-blur-sm shadow-[0_24px_60px_-30px_hsl(222_47%_11%/0.18)]"
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-y-8 py-5 px-3 rounded-2xl border border-border bg-card/80 backdrop-blur-sm shadow-[0_24px_60px_-30px_hsl(222_47%_11%/0.18)]"
       style="opacity: 1; transform: none">
       <div class=" ">
         <div class="flex flex-col items-center text-center px-4">
@@ -1055,17 +496,6 @@
           </div>
         </div>
       </div>
-      <!-- <div class="md:border-l md:border-border/70 border-l border-border/70 md:border-l">
-        <div class="flex flex-col items-center text-center px-4">
-          <div
-            class="font-display font-bold text-4xl md:text-5xl tracking-tight text-foreground font-variant-numeric-tabular">
-            <span class="gradient-text" data-target="98">0</span>%
-          </div>
-          <div class="mt-2 text-sm uppercase tracking-[0.2em] text-muted-foreground">
-            Customer rating
-          </div>
-        </div>
-      </div> -->
     </div>
   </div>
 </section>
@@ -1075,7 +505,6 @@
       <h2 class="font-display font-bold leading-[1.05] mb-4 text-3xl md:text-4xl lg:text-[2.75rem] text-foreground">
         Products
       </h2>
-
       <p class="text-base md:text-lg leading-relaxed max-w-2xl text-muted-foreground">
         Pioneers in accelerating, innovating, and implementing technology
         driven services.
@@ -1109,15 +538,6 @@
             <div class="relative">
               <div
                 class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/15 to-primary/5 border border-primary/20 flex items-center justify-center group-hover:from-primary/25 group-hover:to-primary/10 transition-all duration-300">
-                <!-- <svg     width="24" height="24"
-                                                viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                                stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
-                                                class="lucide lucide-house w-6 h-6 text-primary">
-                                                <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
-                                                <path
-                                                    d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
-                                                </path>
-                                            </svg> -->
 
                 <svg width="24" height="24" class="lucide lucide-house w-6 h-6 text-primary" stroke="currentColor"
                   fill="#ffa200" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
@@ -1129,16 +549,6 @@
                     <path d="M10 9L7 12L10 15M14 9L17 12L14 15"></path>
                   </g>
                 </svg>
-
-                <!-- <svg width="24" height="24" viewBox="0 0 23 23" fill="none"
-                                                stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
-                                                stroke-linejoin="round"
-                                                class="lucide lucide-house w-6 h-6 text-primary">
-                                                <path
-                                                    d="M3 8.2C3 7.07989 3 6.51984 3.21799 6.09202C3.40973 5.71569 3.71569 5.40973 4.09202 5.21799C4.51984 5 5.0799 5 6.2 5H17.8C18.9201 5 19.4802 5 19.908 5.21799C20.2843 5.40973 20.5903 5.71569 20.782 6.09202C21 6.51984 21 7.07989 21 8.2V15.8C21 16.9201 21 17.4802 20.782 17.908C20.5903 18.2843 20.2843 18.5903 19.908 18.782C19.4802 19 18.9201 19 17.8 19H6.2C5.07989 19 4.51984 19 4.09202 18.782C3.71569 18.5903 3.40973 18.2843 3.21799 17.908C3 17.4802 3 16.9201 3 15.8V8.2Z">
-                                                </path>
-                                                <path d="M10 9L7 12L10 15M14 9L17 12L14 15"></path>
-                                            </svg> -->
               </div>
               <span
                 class="absolute -inset-1 rounded-xl bg-primary/30 blur-md opacity-0 group-hover:opacity-50 transition-opacity duration-500 -z-10">
@@ -1423,45 +833,6 @@
     </div>
   </div>
 </section>
-
-
-<style>
-  .logo-box {
-    width: 125px;
-    height: 78px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-  }
-
-  .logo-box img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    object-position: center;
-    filter: brightness(0) invert(1);
-  }
-
-  .homeslider::after {
-    right: 0;
-    background: linear-gradient(to left, #f8f7f5 0, rgba(248, 247, 245, 0) 100%);
-  }
-
-
-
-
-
-  .logo-slider {
-    -webkit-mask-image: linear-gradient(to right,
-        transparent 0%,
-        rgba(0, 0, 0, 0.9) 5%,
-        #000 90%,
-        #000 95%,
-        rgba(0, 0, 0, 0.9) 90%,
-        transparent 100%);
-  }
-</style>
 <section class="scroll-animation  bg-background py-5 px-4 mb-5" style="background: #204855;">
   <div class="scroll-animation flex flex-col items-center text-center max-w-3xl mx-auto show">
     <h2 class="font-display font-bold leading-[1.05] text-3xl md:text-4xl lg:text-[2.75rem] text-foreground text-white ">
@@ -1527,7 +898,6 @@
     </div>
   </div>
 </section>
-</div>
 <script>
   document.addEventListener("DOMContentLoaded", function() {
 
@@ -1535,15 +905,8 @@
 
     if (!slider) return;
 
-    /* ========================================
-       SLIDER SETTINGS
-    ======================================== */
-
     let position = 0;
 
-    // Lower value = slower & smoother
-    // 0.8 - 1.2 = slow
-    // 1.5 - 2.0 = medium
     let speed = 1.2;
 
     let isDragging = false;
@@ -1555,19 +918,9 @@
 
     let lastTime = 0;
 
-
-    /* ========================================
-       ORIGINAL SLIDES
-    ======================================== */
-
     const originalSlides = Array.from(slider.children);
 
     if (!originalSlides.length) return;
-
-
-    /* ========================================
-       DUPLICATE SLIDES
-    ======================================== */
 
     originalSlides.forEach(slide => {
 
@@ -1578,11 +931,6 @@
       slider.appendChild(clone);
 
     });
-
-
-    /* ========================================
-       CALCULATE LOOP WIDTH
-    ======================================== */
 
     function updateLoopWidth() {
 
@@ -1606,11 +954,6 @@
       updatePosition();
     }
 
-
-    /* ========================================
-       KEEP POSITION INSIDE LOOP
-    ======================================== */
-
     function normalizePosition() {
 
       if (!loopWidth) return;
@@ -1624,21 +967,11 @@
       }
     }
 
-
-    /* ========================================
-       UPDATE TRANSFORM
-    ======================================== */
-
     function updatePosition() {
 
       slider.style.transform =
         `translate3d(${position}px, 0, 0)`;
     }
-
-
-    /* ========================================
-       SMOOTH AUTO SCROLL
-    ======================================== */
 
     function animate(currentTime) {
 
@@ -1650,13 +983,7 @@
 
       lastTime = currentTime;
 
-
       if (!isDragging && loopWidth > 0) {
-
-        /*
-         * Delta time makes the movement
-         * smooth and consistent.
-         */
 
         position -= speed * (deltaTime / 16.67);
 
@@ -1668,11 +995,6 @@
 
       requestAnimationFrame(animate);
     }
-
-
-    /* ========================================
-       MOUSE DRAG START
-    ======================================== */
 
     slider.addEventListener("mousedown", function(event) {
 
@@ -1689,10 +1011,6 @@
     });
 
 
-    /* ========================================
-       MOUSE DRAG MOVE
-    ======================================== */
-
     document.addEventListener("mousemove", function(event) {
 
       if (!isDragging) return;
@@ -1707,11 +1025,6 @@
 
     });
 
-
-    /* ========================================
-       MOUSE DRAG END
-    ======================================== */
-
     document.addEventListener("mouseup", function() {
 
       if (!isDragging) return;
@@ -1722,10 +1035,6 @@
 
     });
 
-
-    /* ========================================
-       TOUCH START
-    ======================================== */
 
     slider.addEventListener(
       "touchstart",
@@ -1742,10 +1051,6 @@
       }
     );
 
-
-    /* ========================================
-       TOUCH MOVE
-    ======================================== */
 
     slider.addEventListener(
       "touchmove",
@@ -1768,10 +1073,6 @@
     );
 
 
-    /* ========================================
-       TOUCH END
-    ======================================== */
-
     slider.addEventListener("touchend", function() {
 
       isDragging = false;
@@ -1779,20 +1080,11 @@
     });
 
 
-    /* ========================================
-       TOUCH CANCEL
-    ======================================== */
-
     slider.addEventListener("touchcancel", function() {
 
       isDragging = false;
 
     });
-
-
-    /* ========================================
-       RESIZE
-    ======================================== */
 
     let resizeTimer;
 
@@ -1808,11 +1100,6 @@
 
     });
 
-
-    /* ========================================
-       INITIALIZE
-    ======================================== */
-
     slider.style.cursor = "grab";
 
     updateLoopWidth();
@@ -1821,10 +1108,6 @@
 
   });
 </script>
-
-
-
-
 <script>
   document.addEventListener("DOMContentLoaded", function() {
 
@@ -1841,7 +1124,6 @@
 
         if (entry.isIntersecting) {
 
-          // Video starting se play hoga
           if (!isPlaying) {
             video.currentTime = 0;
             video.playbackRate = 1.5;
@@ -1852,7 +1134,6 @@
 
         } else {
 
-          // Hero section se bahar aane par pause
           video.pause();
           isPlaying = false;
 
@@ -1866,7 +1147,6 @@
 
     observer.observe(hero);
 
-    // Video complete hone par pause
     video.addEventListener("ended", function() {
       video.pause();
       isPlaying = true;

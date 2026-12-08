@@ -1,4 +1,4 @@
-<section class="scroll-animation  post-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5">
+<section class="scroll-animation max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5">
     <div class="relative max-w-7xl mx-auto overflow-hidden rounded-3xl bg-secondary text-secondary-foreground"
         style="opacity: 1; transform: none">
         <div aria-hidden="true"

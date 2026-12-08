@@ -1,8 +1,6 @@
 <?php include 'includes/header.php'; ?>
 <div class="min-h-screen flex flex-col bg-background">
     <div class="mb-5 relative overflow-hidden isolate bg-secondary text-secondary-foreground">
-
-
         <div class="relative z-10">
             <img class="w-100" src="assets/images/our-bank-details.jpg" alt="">
         </div>
@@ -16,23 +14,15 @@
                             class="pointer-events-none absolute -top-32 -right-24 w-72 h-72 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-3xl"
                             style="background: radial-gradient(closest-side, rgba(255, 171, 26, 0.32), transparent 70%);">
                         </span>
-
-
                         <div style="background: #e03337;">
                             <span aria-hidden="true" class="  font-display font-bold text-[6rem]  text-primary/10 ">
                                 <img class="w-48 pl-2" src="assets/images/Kotak-bank-logo.jpg" alt="">
                             </span>
                         </div>
-
                         <ul class="p-3 border-t border-dashed border-border">
-
-
                             <div class="row">
-
                                 <div class="col-md-12">
                                     <div class="relative ">
-
-                                        <!-- <h3 class="mt-4 font-display font-semibold text-xl text-foreground">Licensed &amp; insured professionals</h3> -->
                                         <div class="row">
                                             <div class="col-md-5">
                                                 <p><strong>Account Name:</strong></p>
@@ -65,13 +55,9 @@
                                             <div class="col-md-7">
                                                 <p>Okhla Industrial Area-II, New Delhi</p>
                                             </div>
-
-
-
                                         </div>
                                     </div>
                                 </div>
-
                             </div>
                         </ul>
                     </div>
@@ -82,23 +68,15 @@
                             class="pointer-events-none absolute -top-32 -right-24 w-72 h-72 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-3xl"
                             style="background: radial-gradient(closest-side, rgba(255, 171, 26, 0.32), transparent 70%);">
                         </span>
-
-
                         <div style="background: #004b8f;">
                             <span aria-hidden="true" class="  font-display font-bold text-[6rem]  text-primary/10 ">
                                 <img class="w-48 pl-2" src="assets/images/hdfc_logo.jpg" alt="">
                             </span>
                         </div>
-
                         <ul class="p-3 border-t border-dashed border-border">
-
-
                             <div class="row">
-
                                 <div class="col-md-12">
                                     <div class="relative ">
-
-                                        <!-- <h3 class="mt-4 font-display font-semibold text-xl text-foreground">Licensed &amp; insured professionals</h3> -->
                                         <div class="row">
                                             <div class="col-md-5">
                                                 <p><strong>Account Name:</strong></p>
@@ -137,7 +115,6 @@
                                         </div>
                                     </div>
                                 </div>
-
                             </div>
                         </ul>
                     </div>
@@ -145,7 +122,5 @@
             </div>
         </div>
     </section>
-
 </div>
- 
 <?php include 'includes/footer.php'; ?>

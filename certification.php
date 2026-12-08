@@ -70,49 +70,13 @@ $certificates = [
 ?>
 
 <div class="min-h-screen flex flex-col bg-background">
-
     <div class="mb-5 relative overflow-hidden isolate bg-secondary text-secondary-foreground">
         <div class="relative z-10">
             <img class="w-100" src="assets/images/Certification.jpg" alt="Certifications">
         </div>
     </div>
-
-    <style>
-        /* ====== MODAL FIX: navbar ke upar + center ====== */
-        .modal            { z-index: 200000 !important; }
-        .modal-backdrop   { z-index: 199999 !important; }
-
-        .cert-modal .modal-dialog { margin: 1rem auto; }
-        .cert-modal .modal-content { border-radius: 14px; overflow: hidden; }
-        .cert-modal .modal-body { padding: 0; text-align: center; background: #f5f5f5; }
-        /* .cert-modal .modal-body img {
-            width: 100%;
-            height: auto;
-            max-height: 80vh;
-            object-fit: contain;
-            display: block;
-        } */
-
-        /* Mobile */
-        @media (max-width: 575.98px) {
-            .cert-modal .modal-dialog { margin: .75rem; max-width: calc(100% - 1.5rem); }
-            .cert-modal .modal-title  { font-size: 14px; }
-            /* .cert-modal .modal-body img { max-height: 70vh; } */
-        }
-        /* Tablet */
-        @media (min-width: 576px) and (max-width: 991.98px) {
-            .cert-modal .modal-dialog { max-width: 90%; }
-        }
-        /* Desktop */
-        @media (min-width: 992px) {
-            .cert-modal .modal-dialog { max-width: 850px; }
-        }
-    </style>
-
     <section class="mb-5">
-        <div class="post-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-            <!-- Cards -->
+        <div class=" max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 auto-rows-[220px] gap-5">
                 <?php foreach ($certificates as $i => $c): ?>
                 <a class="min-h-[220px]" href="javascript:void(0)" role="button"
@@ -146,7 +110,6 @@ $certificates = [
                 <?php endforeach; ?>
             </div>
 
-            <!-- Modals -->
             <?php foreach ($certificates as $i => $c): ?>
             <div class="modal fade cert-modal" id="certModal<?= $i ?>" tabindex="-1"
                  aria-labelledby="certModalLabel<?= $i ?>" aria-hidden="true">
@@ -163,13 +126,11 @@ $certificates = [
                 </div>
             </div>
             <?php endforeach; ?>
-
         </div>
     </section>
 </div>
 
 <script>
-    // Modals ko <body> mein shift karo, taaki navbar/parent stacking context unhe na dabaye
     document.addEventListener('DOMContentLoaded', function () {
         document.querySelectorAll('.cert-modal').forEach(function (modal) {
             document.body.appendChild(modal);

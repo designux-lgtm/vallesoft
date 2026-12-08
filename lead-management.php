@@ -1,21 +1,13 @@
 <?php include 'includes/header.php'; ?>
-
-
-
 <div class="min-h-screen flex flex-col bg-background">
     <div class="mb-5 relative overflow-hidden isolate bg-secondary text-secondary-foreground">
-
-
         <div class="relative z-10">
             <img class="w-100" src="assets/images/lead_management_system.jpg" alt="">
         </div>
     </div>
-
-
     <section class="mb-5">
         <div class=" max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="row  grid grid-cols-1 lg:grid-cols-[1.15fr,1fr] justify-between gap-12">
-
                 <div class="col-md-5 scroll-animation scroll-left">
                     <div class="space-y-4">
                         <h4 class="font-display font-semibold scroll-animation">Lead Management System(LMS)</h4>
@@ -48,28 +40,12 @@
                 </style>
                 <div class=" relative col-md-4" style="opacity: 1; transform: none;">
                     <div class="scroll-animation scroll-right iframe-container">
-                    
-                        <iframe
-                            src="assets/iframe/Lead Management Funnel (1).html"
-                            width="100%"
-                            height="100%"
-                            frameborder="0">
+                        <iframe src="assets/iframe/Lead Management Funnel (1).html" width="100%" height="100%" frameborder="0">
                         </iframe>
                     </div>
-
                 </div>
             </div>
         </div>
     </section>
-
-
-
-
-
-
-
-
-
 </div>
-
 <?php include 'includes/footer.php'; ?>

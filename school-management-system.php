@@ -1,19 +1,21 @@
 <?php include 'includes/header.php'; ?>
+<style>
+    .iframe-container {
+        width: 100%;
+        height: 75vh;
+        text-decoration: none;
+    }
 
-
-
+    .iframe-container iframe {
+        width: 100%;
+        height: 100%;
+        display: block;
+    }
+</style>
 <div class="min-h-screen flex flex-col bg-background">
     <div class="mb-5 relative overflow-hidden isolate bg-secondary text-secondary-foreground">
-
-
         <div class="relative z-10">
             <img class="w-100" src="assets/images/eschool_management.jpg" alt="">
-            <!-- <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" style="position:  absolute; z-index: 99999; bottom: 0px;">
-                <div style="opacity: 1; transform: none;">
-                    <h1 class="font-display font-bold text-white text-4xl md:text-5xl lg:text-6xl leading-[1.05] mt-6 max-w-3xl mx-auto">About us
-                    <span class="gradient-text">right</span></h1>
-                </div>
-            </div> -->
         </div>
     </div>
     <section class="mb-5">
@@ -21,11 +23,8 @@
             <div>
                 <div class="space-y-5" style="opacity: 1; transform: none;">
                     <div class="space-y-3">
-
                         <h4 class="font-display font-semibold scroll-animation">eSchool Management System</h4>
-
                         <p class="scroll-animation">School /College Management System is one of the amazing products of Vallesoft, constantly on the bring, for creating new software tools and enhancing the leverage of technology to improve human, business performances and organizational skills.</p>
-
                     </div>
                     <div class="mb-5 row justify-between ">
                         <div class="col-md-6 space-y-3 scroll-animation scroll-left">
@@ -38,28 +37,9 @@
                             </ul>
 
                         </div>
-                        <style>
-                            .iframe-container {
-                                width: 100%;
-                                height: 75vh;
-                                text-decoration: none;
-                            }
-
-                            .iframe-container iframe {
-                                width: 100%;
-                                height: 100%;
-                                display: block;
-                            }
-                        </style>
                         <div class="col-md-4 scroll-animation scroll-right">
-                            
                             <div class="scroll-animation scroll-right iframe-container">
-                                
-                                <iframe
-                                    src="assets/iframe/School Management Solution.html"
-                                    width="100%"
-                                    height="100%"
-                                    frameborder="0">
+                                <iframe src="assets/iframe/School Management Solution.html" width="100%" height="100%" frameborder="0">
                                 </iframe>
                             </div>
                         </div>
@@ -69,18 +49,6 @@
             </div>
         </div>
     </section>
-
-
-
-
-
-
-
-
-
-
-
-
 </div>
 
 <?php include 'includes/footer.php'; ?>
