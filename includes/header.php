@@ -20,14 +20,9 @@ function isNavActive($pages, $currentPage)
 </head>
 
 <body>
-
-
-
-
-
     <header class="vs-header" id="vsHeader">
 
-        <!-- TOP INFORMATION BAR -->
+
         <div class="vs-topbar">
             <div class="vs-container vs-topbar-inner">
 
@@ -55,12 +50,10 @@ function isNavActive($pages, $currentPage)
         </div>
 
 
-        <!-- MAIN NAVIGATION -->
         <div class="vs-navbar" id="vsNavbar">
 
             <div class="vs-container vs-navbar-inner">
 
-                <!-- LOGO -->
                 <a href="index.php" class="vs-logo">
                     <img
                         src="assets/images/logo-2.png"
@@ -68,11 +61,7 @@ function isNavActive($pages, $currentPage)
                         class="w-75">
                 </a>
 
-
-                <!-- DESKTOP / MOBILE NAVIGATION DRAWER -->
                 <div class="vs-nav-drawer" id="vsNavDrawer">
-
-                    <!-- MOBILE DRAWER HEADER -->
                     <div class="vs-mobile-header">
 
                         <span>Navigation Menu</span>
@@ -91,8 +80,6 @@ function isNavActive($pages, $currentPage)
                     <nav class="vs-navigation" aria-label="Main Navigation">
 
                         <ul class="vs-nav-list">
-
-                            <!-- HOME -->
                             <li class="vs-nav-item">
 
                                 <a href="index.php"
@@ -105,8 +92,6 @@ function isNavActive($pages, $currentPage)
 
                             </li>
 
-
-                            <!-- COMPANY MEGA MENU -->
                             <li class="vs-nav-item vs-has-mega <?= isNavActive([
                                                                     'about_us.php',
                                                                     'strategy.php',
@@ -178,9 +163,6 @@ function isNavActive($pages, $currentPage)
                                 </div>
 
                             </li>
-
-
-                            <!-- SERVICES MEGA MENU -->
                             <li class="vs-nav-item vs-has-mega <?= isNavActive([
                                                                     'software-development-service.php',
                                                                     'mobile-app-development.php',
@@ -283,9 +265,6 @@ function isNavActive($pages, $currentPage)
                                 </div>
 
                             </li>
-
-
-                            <!-- PRODUCTS MEGA MENU -->
                             <li class="vs-nav-item vs-has-mega <?= isNavActive([
                                                                     'erp-solution.php',
                                                                     'crm-software.php',
@@ -389,8 +368,6 @@ function isNavActive($pages, $currentPage)
 
                             </li>
 
-
-                            <!-- CAREERS -->
                             <li class="vs-nav-item">
 
                                 <a href="career.php"
@@ -403,8 +380,6 @@ function isNavActive($pages, $currentPage)
 
                             </li>
 
-
-                            <!-- CERTIFICATION -->
                             <li class="vs-nav-item">
 
                                 <a href="certification.php"
@@ -420,18 +395,12 @@ function isNavActive($pages, $currentPage)
                         </ul>
 
                     </nav>
-
-
-                    <!-- MOBILE CONTACT -->
                     <a href="contact-us.php" class="vs-mobile-contact">
                         Contact Us
                         <i data-lucide="arrow-right"></i>
                     </a>
 
                 </div>
-
-
-                <!-- DESKTOP CONTACT -->
                 <a href="contact-us.php" class="vs-desktop-contact">
 
                     Contact
@@ -440,8 +409,6 @@ function isNavActive($pages, $currentPage)
 
                 </a>
 
-
-                <!-- MOBILE HAMBURGER -->
                 <button
                     type="button"
                     class="vs-menu-toggle"
@@ -460,9 +427,6 @@ function isNavActive($pages, $currentPage)
             </div>
 
         </div>
-
-
-        <!-- MOBILE BACKDROP -->
         <div class="vs-backdrop" id="vsBackdrop"></div>
 
     </header>

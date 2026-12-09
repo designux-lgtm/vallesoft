@@ -402,4 +402,5 @@
         </div>
     </section>
 </div>
+<?php include 'includes/trial-popup.php'; ?>
 <?php include 'includes/footer.php'; ?>

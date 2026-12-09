@@ -1154,5 +1154,6 @@
 
   });
 </script>
+<?php include 'includes/trial-popup.php'; ?>
 <?php include 'includes/contact_us.php'; ?>
 <?php include 'includes/footer.php'; ?>
