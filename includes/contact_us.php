@@ -13,20 +13,20 @@
             style=" background: radial-gradient(closest-side,rgba(255, 171, 26, 0.5),transparent 70%);">
         </div>
         <div class="relative z-10 px-4 sm:px-10  py-8 grid grid-cols-1  gap-10 items-center">
-            <div class="row  ">
-                <div class="col-md-5">
-                    <h3 class=" font-bold text-white mb-4 leading-[1.1]">
+            <div class="row leading-normal space-y-4 ">
+                <div class="col-md-4">
+                    <h4 class=" font-bold text-white leading-[1.1] mb-4 ">
                         SIGNUP OUR SUBSCRIBE
                     </h3>
                     <p class="text-white/70 text-base md:text-lg max-w-xl">
-                        Signup our newsletter today to get notify<br>about latest updates !
+                        Signup our newsletter today to get notify about latest updates !
                     </p>
                 </div>
-                <div class="col-md-7 flex flex-col sm:flex-row lg:flex-col ">
+                <div class="col-md-8 flex flex-col sm:flex-row lg:flex-col ">
                     <div class="row">
                         <div class="col-md-12 mb-3">
                             <div class="row">
-                                <div class="col-md-2">
+                                <div class="col-5 col-md-2">
                                     <a class="w-full sm:w-auto" href="javascript:void(0);"
                                         onclick="showMobile()">
                                         <button type="button"
@@ -35,7 +35,7 @@
                                         </button>
                                     </a>
                                 </div>
-                                <div class="col-md-3">
+                                <div class="col-6 col-md-3">
                                     <a href="javascript:void(0);" class="w-full sm:w-auto"
                                         onclick="showEmail()">
                                         <button type="button"
@@ -48,20 +48,15 @@
                         </div>
                         <div class="row">
                             <div class="col-md-6" id="mobileInputBox">
-                                <input type="tel"
-                                    class="flex w-full rounded-md border px-3 py-1 text-base file:border-0 file:bg- file:text-sm file:font-medium file:text-foreground placeholder:text-muted focus-visible:outline-none md:text-sm h-12 border-border text-white hover: hover:text-white border bg-white/5"
-                                    id="phone" name="phone" required="" maxlength="10"
-                                    placeholder="Enter Mobile Numbers">
+                                <input type="tel" class="flex w-full rounded-md border px-3 py-1 text-base file:border-0 file:bg- file:text-sm file:font-medium file:text-foreground placeholder:text-muted focus-visible:outline-none md:text-sm h-12 border-border text-white hover: hover:text-white border bg-white/5" id="phone" name="phone" required="" maxlength="10" placeholder="Enter Mobile Numbers">
                             </div>
                             <div class="col-md-6" id="emailInputBox" style="display: none;">
-                                <input type="email"
-                                    class="flex w-full rounded-md border px-3 py-1 text-base file:border-0 file:bg file:text-sm file:font-medium file:text-foreground placeholder:text-mute focus-visible:outline-none md:text-sm h-12 border-border text-white hover hover:text-white border bg-white/5"
+                                <input type="email" class="flex w-full rounded-md border px-3 py-1 text-base file:border-0 file:bg file:text-sm file:font-medium file:text-foreground placeholder:text-mute focus-visible:outline-none md:text-sm h-12 border-border text-white hover hover:text-white border bg-white/5"
                                     id="email" name="email" placeholder="Enter Email ID">
                             </div>
-                            <div class="col-md-6 d-flex align-items-end">
+                            <div class="col-md-6">
                                 <div class="row">
-
-                                    <div class="col-md-6 m-2 justify-center"
+                                    <div class="col-md-7 py-3"
                                         style=" display: flex; align-items: end; align-items: center;">
                                         <input type="checkbox" style="position: relative;"
                                             name="term_condition">
@@ -83,16 +78,8 @@
                                 </div>
                             </div>
                         </div>
-
-
                     </div>
-
-
-
-
-
                 </div>
-
             </div>
         </div>
     </div>

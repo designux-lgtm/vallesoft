@@ -36,7 +36,6 @@
       cursor: pointer
     }
 
-    /* ===== Bootstrap Modal wrapper ===== */
     #vs.modal {
       padding: 12px 0;
     }
@@ -254,7 +253,6 @@
       }
     }
 
-    /* ===== Right ===== */
     .form-side {
       position: relative;
       padding: 40px 34px 30px;
@@ -569,7 +567,7 @@
       }
     }
 
-    /* Success */
+
     .done {
       display: none;
       text-align: center;
@@ -851,10 +849,8 @@
     }
 
     function progress() {
-      // No progress bar is displayed in this popup design.
     }
 
-    /* Demo captcha. Production me PHP session captcha use karo (canvas ki jagah <img src="captcha.php">) */
     function newCaptcha() {
       const set = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz23456789';
       code = Array.from({
@@ -895,7 +891,6 @@
 
 
 
-    /* Submit */
     f.addEventListener('submit', async e => {
       e.preventDefault();
       fields.forEach(touch);
@@ -970,8 +965,6 @@
     }
 
 
-
-    /* Open / close using Bootstrap Modal */
     vs.addEventListener('shown.bs.modal', () => {
       f.reset();
       f.querySelectorAll('.touched').forEach(n => n.classList.remove('touched'));

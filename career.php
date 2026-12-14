@@ -72,7 +72,7 @@
                                                 <circle cx="12" cy="12" r="10"></circle>
                                                 <path d="m9 12 2 2 4-4"></path>
                                             </svg>
-                                            <p>Apply at : <span>hr@vallesoft.com</span> or alternatively call @ 9811206589</p>
+                                            <p> Apply at : <a href="mailto:hr@vallesoft.com">hr@vallesoft.com</a> or alternatively call @ 9811206589</p>
                                         </li>
                                     </ul>
                                 </div>
@@ -128,7 +128,7 @@
                                                 <circle cx="12" cy="12" r="10"></circle>
                                                 <path d="m9 12 2 2 4-4"></path>
                                             </svg>
-                                            <p>Apply at : <span>hr@vallesoft.com</span> or alternatively call @ 9811206589</p>
+                                            <p> Apply at : <a href="mailto:hr@vallesoft.com">hr@vallesoft.com</a> or alternatively call @ 9811206589</p>
                                         </li>
                                     </ul>
                                 </div>
@@ -210,7 +210,7 @@
                                                 <circle cx="12" cy="12" r="10"></circle>
                                                 <path d="m9 12 2 2 4-4"></path>
                                             </svg>
-                                            <p> Apply at : <span>hr@vallesoft.com</span> or alternatively call @ 9811206589</p>
+                                            <p> Apply at : <a href="mailto:hr@vallesoft.com">hr@vallesoft.com</a> or alternatively call @ 9811206589</p>
                                         </li>
                                     </ul>
                                 </div>
@@ -270,11 +270,15 @@
                                                 <path d="m9 12 2 2 4-4"></path>
                                             </svg>Excellent application development skills based on good problem solving and database design skills.
                                         </li>
+
+
+
                                         <li class="flex items-start gap-2.5 text-sm text-foreground/85">
                                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check w-4 h-4 text-primary mt-0.5 shrink-0">
                                                 <circle cx="12" cy="12" r="10"></circle>
                                                 <path d="m9 12 2 2 4-4"></path>
-                                            </svg> Apply at : <span>hr@vallesoft.com</span> or alternatively call @ 9811206589
+                                            </svg>
+                                            <p> Apply at : <a href="mailto:hr@vallesoft.com">hr@vallesoft.com</a> or alternatively call @ 9811206589</p>
                                         </li>
                                     </ul>
                                 </div>
@@ -290,28 +294,31 @@
                                     </p>
                                     <h5>Job Description</h5>
                                     <p>Urgently looking for Sr. Web Designers with a creative mind and exceptional skill set, Must have keen understanding of user experience, exceptional communication skills, attention to detail, self-motivation &amp; the ability to hit the deadline every time. Good experience in making the responsive websites like design graphics, web page layouts, menus, logos, UI/UX designs etc. in Adobe Photoshop. Design skills with Proficiency in designing with XHTML,CSS &amp; browser compatibility issues as design considerations.Good CSS Skills. Must have good knowledge in web development using PHP/MySQL Excellent in any CMS (Wordpress, Magento, Drupal, etc.) Experience with PHP frameworks, JavaScript libraries like Jquery Experience with MySQL database. </p>
-                                
+
                                     <h5>Key Responsibilities</h5>
                                     <ul class="space-y-4">
                                         <li class="flex items-start gap-2.5 text-sm text-foreground/85">
                                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check w-4 h-4 text-primary mt-0.5 shrink-0">
                                                 <circle cx="12" cy="12" r="10"></circle>
                                                 <path d="m9 12 2 2 4-4"></path>
-                                            </svg>Must have good knowledge in web development using PHP/MySQL Excellent in any CMS (Wordpress, Magento, Drupal, etc.)</li>
+                                            </svg>Must have good knowledge in web development using PHP/MySQL Excellent in any CMS (Wordpress, Magento, Drupal, etc.)
+                                        </li>
                                         <li class="flex items-start gap-2.5 text-sm text-foreground/85">
-                                                  <path d="m9 12 2 2 4-4"></path>
-                                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check w-4 h-4 text-primary mt-0.5 shrink-0">
+                                            <path d="m9 12 2 2 4-4"></path>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check w-4 h-4 text-primary mt-0.5 shrink-0">
                                                 <circle cx="12" cy="12" r="10"></circle>
                                                 <path d="m9 12 2 2 4-4"></path>
-                                            </svg>Experience with PHP frameworks, JavaScript libraries like Jquery Experience with MySQL database.</li>
+                                            </svg>Experience with PHP frameworks, JavaScript libraries like Jquery Experience with MySQL database.
+                                        </li>
                                         <li class="flex items-start gap-2.5 text-sm text-foreground/85">
                                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check w-4 h-4 text-primary mt-0.5 shrink-0">
                                                 <circle cx="12" cy="12" r="10"></circle>
-                                            </svg> Apply at : <span><a href="mailto:hr@vallesoft.com">hr@vallesoft.com </a></span> or alternatively call @ 9811206589</li>
+                                                <path d="m9 12 2 2 4-4"></path>
+                                            </svg>
+                                            <p> Apply at : <a href="mailto:hr@vallesoft.com">hr@vallesoft.com</a> or alternatively call @ 9811206589</p>
+                                        </li>
                                     </ul>
                                 </div>
-
-
                             </div>
                         </div>
                     </div>
@@ -324,5 +331,5 @@
 <script src="assets/js/jquery-3.6.0.min.js"></script>
 <script src="assets/js/popper.min.js"></script>
 <script src="assets/js/bootstrap.min.js"></script>
- 
+
 <?php include 'includes/footer.php'; ?>

@@ -5665,14 +5665,7 @@ p {
   transform: translateX(0);
 }
 
-.row {
-  flex-shrink: 0;
-  width: 100%;
-  max-width: 100%;
-  padding-right: calc(var(--bs-gutter-x) * 0) !important;
-  padding-left: calc(var(--bs-gutter-x) * .0) !important;
-  margin-top: var(--bs-gutter-y);
-}
+
 
 .side-map {
   width: 100%;
@@ -5855,16 +5848,6 @@ p {
 }
 
 
-
-.row {
-  --bs-gutter-x: 0 !important;
-  --bs-gutter-y: 0 !important;
-  display: flex;
-  flex-wrap: wrap;
-  margin-top: 0px !important;
-  margin-right: 0px !important;
-  margin-left: 0px !important;
-}
 
 
 

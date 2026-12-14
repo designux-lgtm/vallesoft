@@ -833,7 +833,8 @@
     </div>
   </div>
 </section>
-<section class="scroll-animation  bg-background py-5 px-4 mb-5" style="background: #204855;">
+<section class="scroll-animation  bg-background py-5 px-4 mb-5" style="background: #101a2b;">
+  <div aria-hidden="true" class="pointer-events-none absolute inset-0 grid-pattern-dark radial-fade opacity-80"></div>
   <div class="scroll-animation flex flex-col items-center text-center max-w-3xl mx-auto show">
     <h2 class="font-display font-bold leading-[1.05] text-3xl md:text-4xl lg:text-[2.75rem] text-foreground text-white ">
       Our Partners
