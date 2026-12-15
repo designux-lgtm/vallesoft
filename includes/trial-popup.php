@@ -666,7 +666,7 @@
 
       .form-side {
         padding: 32px 22px 24px;
-        
+
       }
 
       .x {
@@ -706,7 +706,7 @@
             <h2 id="t">ValleSoft Customer Relationship Management (VSCRM)</h2>
             <div class="pill"> <span class="w-75 inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase bg-white/5 text-primary border border-[#ffffff1a]">
                 <span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse-glow">
-                </span>30 Days Free Trial
+                </span>15 Days Free Trial
               </span></div>
             <p>VSCRM : A fully Customizable customer relationship management software specially for beauty &amp; wellness
               sector</p>
@@ -774,8 +774,7 @@
                 <div class="err">Please enter a valid email.</div>
               </div>
               <div class="f" style="--i:2">
-                <input id="p" name="phone" type="tel" placeholder=" " autocomplete="tel" pattern="[+0-9\s\-]{8,15}"
-                  inputmode="tel" required>
+                <input id="p" name="phone" type="text" placeholder="" autocomplete="off" inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" required>
                 <label for="p">Phone no</label>
                 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                   stroke-linecap="round" stroke-linejoin="round">
@@ -817,7 +816,7 @@
                 <path d="M14 27l8 8 16-17" />
               </svg>
               <h4>You're all set!</h4>
-              <p>Your 30 days free trial request has been received.<br>Our team will contact you shortly.</p>
+              <p>Your 15 days free trial request has been received.<br>Our team will contact you shortly.</p>
             </div>
           </section>
         </div>
@@ -849,6 +848,7 @@
     }
 
     function progress() {
+
     }
 
     function newCaptcha() {
@@ -981,6 +981,11 @@
         }
       }, AUTO_OPEN_MS);
     }
+  </script>
+  <script>
+    document.getElementById("p").addEventListener("input", function() {
+      this.value = this.value.replace(/[^0-9]/g, "").slice(0, 10);
+    });
   </script>
 </body>
 

@@ -25,7 +25,7 @@
         </p>
         <div class="mt-9 flex flex-col sm:flex-row gap-3">
           <a href="#contact">
-            <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 shadow rounded-md h-12 px-6 text-base font-semibold bg-primary text-primary-foreground hover:bg-primary/90 ring-glow active:scale-[0.98]"> Get Started
+            <button  type="button" id="openVscrmTrial" class="inline-flex items-center justify-center gap-2 whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50  shadow rounded-md h-12 px-6 text-base font-semibold bg-primary text-primary-foreground hover:bg-primary/90 ring-glow active:scale-[0.98]"> Get Started
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2 w-4 h-4">
                 <path d="M5 12h14"></path>
                 <path d="m12 5 7 7-7 7"></path>
@@ -198,7 +198,7 @@
     </div>
   </div>
 </section>
-<section class="video-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5">
+<section class="d-none d-md-block video-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5">
   <div class="video-box ">
     <video class="background-video" autoplay muted loop playsinline preload="metadata">
       <source src="assets/images/background.mp4" type="video/mp4">
@@ -213,6 +213,11 @@
 
   </div>
 </section>
+<div class="d-block d-md-none my-5">
+  <video autoplay muted loop playsinline preload="metadata">
+    <source src="assets/images/ValleSoft_video_1080p_optimized.mp4" type="video/mp4">
+  </video>
+</div>
 <section class="mb-5 bg-background">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="scroll-animation flex flex-col items-center text-center max-w-3xl mx-auto">
@@ -1154,6 +1159,21 @@
     });
 
   });
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const button = document.getElementById("openVscrmTrial");
+    const modalElement = document.getElementById("vs");
+
+    if (button && modalElement && window.bootstrap) {
+        button.addEventListener("click", function () {
+            const modal = bootstrap.Modal.getOrCreateInstance(modalElement);
+            modal.show();
+        });
+    }
+
+});
 </script>
 <?php include 'includes/trial-popup.php'; ?>
 <?php include 'includes/contact_us.php'; ?>
